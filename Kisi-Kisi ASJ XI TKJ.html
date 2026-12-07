@@ -1,0 +1,2132 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kisi-Kisi ASJ XI TKJ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: rel nomor di kiri (sticky), kolom baca di kanan; di ponsel rel jadi daftar lipat.
+   Warna: abu kebiruan netral, satu aksen biru, kuning hangat khusus untuk "yang perlu diingat". */
+:root {
+  --bg: #F1F3F6;
+  --surface: #FFFFFF;
+  --head-bg: #E7EBF1;
+  --ink: #16202B;
+  --muted: #566475;
+  --line: #D4DAE2;
+  --accent: #2457C5;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #E2EAFA;
+  --note: #FFF1D6;
+  --note-ink: #4D3300;
+  --note-code: #F5DFB0;
+  --code-bg: #E6EAF0;
+  --good: #14733B;
+  --good-soft: #DCF2E4;
+  --bad: #B3261E;
+  --bad-soft: #FBE2E0;
+  --term: #101821;
+  --term-ink: #DCE5EE;
+  --term-label: #8FB4F5;
+  --f-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F141A;
+    --surface: #171E27;
+    --head-bg: #202A36;
+    --ink: #E5EAF0;
+    --muted: #98A5B4;
+    --line: #2A3441;
+    --accent: #7DA6FF;
+    --accent-ink: #0B1424;
+    --accent-soft: #1D2A44;
+    --note: #2A2414;
+    --note-ink: #F0DBAE;
+    --note-code: #44381C;
+    --code-bg: #243040;
+    --good: #66D492;
+    --good-soft: #15301F;
+    --bad: #FF8F86;
+    --bad-soft: #3A1C1A;
+    --term: #0A0F15;
+    --term-ink: #DCE5EE;
+    --term-label: #8FB4F5;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0F141A;
+  --surface: #171E27;
+  --head-bg: #202A36;
+  --ink: #E5EAF0;
+  --muted: #98A5B4;
+  --line: #2A3441;
+  --accent: #7DA6FF;
+  --accent-ink: #0B1424;
+  --accent-soft: #1D2A44;
+  --note: #2A2414;
+  --note-ink: #F0DBAE;
+  --note-code: #44381C;
+  --code-bg: #243040;
+  --good: #66D492;
+  --good-soft: #15301F;
+  --bad: #FF8F86;
+  --bad-soft: #3A1C1A;
+  --term: #0A0F15;
+  --term-ink: #DCE5EE;
+  --term-label: #8FB4F5;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 16px;
+  line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 56px;
+}
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.wrap { max-width: 1120px; margin-inline: auto; }
+
+/* header */
+.top { padding-block: 28px 18px; border-bottom: 1px solid var(--line); }
+.kicker {
+  font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+  font-weight: 600;
+}
+h1 {
+  font-family: var(--f-display); font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.1;
+  margin: 6px 0 8px; letter-spacing: -.015em; text-wrap: balance;
+}
+.lead { margin: 0; max-width: 68ch; color: var(--muted); font-size: 15px; }
+.tabrow { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; margin-top: 18px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.tabs a {
+  padding: 8px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface);
+  color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px;
+}
+.tabs a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.prog { min-width: 220px; flex: 0 1 300px; }
+.prog .pt { font-size: 13px; color: var(--muted); margin-bottom: 4px; display: block; }
+.bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
+.warn {
+  margin: 16px 0 0; padding: 10px 14px; font-size: 14px; background: var(--accent-soft);
+  border-radius: 6px; max-width: 80ch;
+}
+
+/* layout */
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 20px; }
+.rail { min-width: 0; }
+.rail details > summary {
+  list-style: none; cursor: pointer; padding: 12px 14px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px; font-weight: 600; font-size: 15px;
+}
+.rail details > summary::-webkit-details-marker { display: none; }
+.rail details[open] > summary { margin-bottom: 12px; }
+main { min-width: 0; }
+@media (min-width: 900px) {
+  .layout { grid-template-columns: 280px minmax(0, 1fr); gap: 32px; }
+  .rail { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow-y: auto; padding-right: 4px; }
+  .rail details > summary { display: none; }
+}
+
+.ng { margin-bottom: 14px; }
+.ng-t { font-size: 12px; line-height: 1.35; color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+.ng-n { display: flex; flex-wrap: wrap; gap: 6px; }
+.nb {
+  width: 38px; height: 34px; display: grid; place-items: center; border: 1px solid var(--line);
+  background: var(--surface); border-radius: 6px; text-decoration: none; color: var(--ink);
+  font-family: var(--f-mono); font-size: 13px; font-variant-numeric: tabular-nums;
+}
+.nb:hover { border-color: var(--accent); }
+.nb.is-done { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.nb.is-cur { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+
+/* item */
+.crumb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+.crumb .no { font-family: var(--f-display); font-weight: 700; color: var(--accent); font-size: 14px; }
+.crumb .of { font-weight: 500; color: var(--muted); }
+.crumb .lv { border: 1px solid var(--line); border-radius: 999px; padding: 0 10px; font-size: 12px; background: var(--surface); }
+h2 {
+  font-family: var(--f-display); font-size: clamp(1.4rem, 3.6vw, 1.9rem); line-height: 1.2;
+  margin: 8px 0 14px; letter-spacing: -.01em; text-wrap: balance;
+}
+h3.sub { font-family: var(--f-display); font-size: 1.05rem; margin: 28px 0 10px; }
+.ind {
+  margin: 0 0 20px; padding: 10px 14px; background: var(--accent-soft); border-radius: 6px;
+  font-size: 14.5px; max-width: 80ch;
+}
+.ind span { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; color: var(--accent); margin-bottom: 2px; }
+.read p { max-width: 70ch; margin: 0 0 1em; }
+code {
+  font-family: var(--f-mono); font-size: .88em; background: var(--code-bg); padding: 1px 6px;
+  border-radius: 4px; overflow-wrap: anywhere;
+}
+.tbl {
+  overflow-x: auto; margin: 1.1em 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+}
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; line-height: 1.5; }
+th { text-align: left; background: var(--head-bg); font-weight: 600; font-size: 13px; }
+th, td { padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td { min-width: 120px; }
+td code { font-size: .85em; }
+
+.term { margin: 1.1em 0; background: var(--term); color: var(--term-ink); border-radius: 8px; overflow: hidden; }
+.term figcaption {
+  font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--term-label); padding: 8px 14px; border-bottom: 1px solid rgba(255, 255, 255, .09);
+}
+.term pre { margin: 0; padding: 12px 14px; overflow-x: auto; font-family: var(--f-mono); font-size: 13.5px; line-height: 1.55; }
+.term code { background: none; padding: 0; color: inherit; font-size: inherit; overflow-wrap: normal; }
+
+.note { background: var(--note); color: var(--note-ink); border-radius: 8px; padding: 16px 18px; margin: 1.6em 0; max-width: 80ch; }
+.note h3 { font-family: var(--f-display); font-size: 1rem; margin: 0 0 6px; }
+.note ul { margin: 0; padding-left: 1.2em; }
+.note li { margin-block: .35em; }
+.note code { background: var(--note-code); }
+
+.qbox { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; margin-top: 1.6em; max-width: 80ch; }
+.q-h { font-family: var(--f-display); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+.q-s { margin: 8px 0; }
+.opts { display: grid; gap: 8px; margin-top: 12px; }
+.opt {
+  display: flex; gap: 12px; align-items: flex-start; width: 100%; min-width: 0; text-align: left;
+  padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg);
+  color: var(--ink); font: inherit; font-size: 15px; line-height: 1.5; cursor: pointer;
+}
+.opt:hover:not(:disabled) { border-color: var(--accent); }
+.opt:disabled { color: var(--ink); cursor: default; }
+.ltr {
+  flex: none; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%;
+  background: var(--head-bg); font-size: 13px; font-weight: 600;
+}
+.otx { min-width: 0; overflow-wrap: anywhere; padding-top: 2px; }
+.mono .otx { font-family: var(--f-mono); font-size: 13.5px; }
+.opt.ok { border-color: var(--good); background: var(--good-soft); }
+.opt.ok .ltr { background: var(--good); color: var(--surface); }
+.opt.no { border-color: var(--bad); background: var(--bad-soft); }
+.opt.no .ltr { background: var(--bad); color: var(--surface); }
+.fb { margin-top: 12px; padding: 12px 14px; border-radius: 8px; font-size: 15px; }
+.fb-ok { background: var(--good-soft); }
+.fb-no { background: var(--bad-soft); }
+.fb-act { margin-top: 8px; }
+.lnk { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
+
+.pager { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin-top: 26px; }
+.btn {
+  display: inline-block; padding: 10px 16px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface); color: var(--ink); font: inherit; font-size: 15px; font-weight: 600;
+  text-decoration: none; cursor: pointer;
+}
+.btn:hover { border-color: var(--accent); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.paham.is-on { background: var(--good-soft); border-color: var(--good); }
+
+.lat-meta { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+.lat .bar { max-width: 80ch; }
+.score { font-family: var(--f-display); color: var(--accent); }
+.wrong .nb { text-decoration: none; }
+
+.sum-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px; }
+.sum { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+.sum h4 { margin: 0 0 6px; font-family: var(--f-display); font-size: 15px; line-height: 1.3; }
+.sum h4 a { text-decoration: none; color: var(--ink); }
+.sum h4 a:hover { color: var(--accent); }
+.sn { display: inline-block; min-width: 1.6em; font-family: var(--f-mono); color: var(--accent); }
+.sum ul { margin: 0; padding-left: 1.1em; font-size: 14px; line-height: 1.5; }
+.sum li { margin-block: .3em; }
+
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+
+@media (max-width: 560px) {
+  .opt { font-size: 14.5px; }
+  .qbox { padding: 14px; }
+  .pager .btn { flex: 1 1 100%; text-align: center; }
+  .pager span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="kicker">SMK Galajuara Kota Bekasi &middot; XI TKJ &middot; PAS Ganjil 2026/2027</div>
+    <h1>Kisi-Kisi Administrasi Sistem Jaringan</h1>
+    <p class="lead">40 kisi-kisi disusun urut sesuai nomor di lembar kisi-kisi. Tiap nomor berisi penjelasan, poin yang perlu diingat, dan satu soal latihan dengan pembahasan.</p>
+    <div class="tabrow">
+      <nav class="tabs" aria-label="Bagian situs">
+        <a href="#k-1" data-tab="materi">Materi 1&ndash;40</a>
+        <a href="#latihan" data-tab="latihan">Latihan 40 soal</a>
+        <a href="#ringkasan" data-tab="ringkasan">Ringkasan</a>
+      </nav>
+      <div class="prog" id="prog" role="progressbar" aria-label="Kisi-kisi yang sudah dipahami" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0">
+        <span class="pt" id="pt">0 dari 40 kisi-kisi sudah dipahami</span>
+        <div class="bar"><i id="pb" style="width:0%"></i></div>
+      </div>
+    </div>
+    <p class="warn">Di soal ujian, nama user, alamat IP, dan nama file bisa berbeda dari contoh di sini. Pahami alurnya, jangan hanya menghafal bentuk perintahnya.</p>
+  </header>
+
+  <div class="layout">
+    <aside class="rail">
+      <details id="navd">
+        <summary id="navsum">Pilih nomor kisi-kisi (1&ndash;40)</summary>
+        <div id="nav"></div>
+      </details>
+    </aside>
+    <main id="main"><noscript>Halaman ini membutuhkan JavaScript untuk menampilkan materi.</noscript></main>
+  </div>
+
+  <footer>Disusun dari lembar kisi-kisi PAS Ganjil Administrasi Sistem Jaringan kelas XI TKJ 1 dan 2, tahun ajaran 2026/2027 (penyusun: Zulfiqri, S.Kom). Progres belajar tersimpan di browser ini saja.</footer>
+</div>
+
+<script>
+const GROUPS = [
+  { name: "Konsep Sistem Operasi Jaringan dan Virtualisasi", from: 1, to: 4 },
+  { name: "Instalasi dan Struktur Direktori Linux", from: 5, to: 7 },
+  { name: "Perintah Dasar Linux (Command Line)", from: 8, to: 11 },
+  { name: "Manajemen User, Group, dan Hak Akses", from: 12, to: 16 },
+  { name: "Manajemen Paket dan Layanan (Service)", from: 17, to: 19 },
+  { name: "Konfigurasi Jaringan pada Server", from: 20, to: 21 },
+  { name: "Remote Server (SSH) dan File Sharing", from: 22, to: 24 },
+  { name: "Backup, Monitoring, dan Keamanan Server", from: 25, to: 28 },
+  { name: "Instalasi dan Konfigurasi Server Basis Data (MariaDB/MySQL)", from: 29, to: 32 },
+  { name: "Manajemen User dan Hak Akses Basis Data", from: 33, to: 36 },
+  { name: "Backup, Restore, dan Pengelolaan Data pada Basis Data", from: 37, to: 40 }
+];
+
+const VBOX = {
+  head: ["Mode adapter", "VM ke internet", "Host dan VM", "Komputer lain di LAN ke VM", "Antar VM"],
+  rows: [
+    ["**NAT**", "Ya", "VM bisa ke host, host tidak bisa ke VM tanpa port forwarding", "Tidak (kecuali port forwarding)", "Tidak"],
+    ["**Bridged Adapter**", "Ya", "Ya", "Ya, IP satu segmen dengan LAN", "Ya"],
+    ["**Host-only Adapter**", "Tidak", "Ya", "Tidak", "Ya"],
+    ["**Internal Network**", "Tidak", "Tidak", "Tidak", "Ya, sesama internal network"]
+  ]
+};
+
+const DATA = [
+  // 1
+  {
+    judul: "Sistem operasi jaringan dan sistem operasi desktop",
+    lv: "C2 Memahami",
+    ind: "Peserta didik dapat membedakan sistem operasi jaringan dengan sistem operasi desktop.",
+    b: [
+      "**Sistem operasi jaringan** (Network Operating System, NOS) adalah sistem operasi yang dirancang untuk menyediakan layanan kepada banyak komputer lain (client) lewat jaringan, misalnya web, database, DNS, dan file sharing. Contohnya Debian Server, Ubuntu Server, dan Windows Server.",
+      "**Sistem operasi desktop** dirancang untuk dipakai satu orang pada satu komputer untuk pekerjaan harian seperti mengetik, browsing, dan menonton video. Contohnya Windows 10/11 dan Ubuntu Desktop.",
+      { t: { head: ["Aspek", "OS jaringan (server)", "OS desktop"], rows: [
+        ["Tujuan", "Melayani banyak client", "Melayani satu pengguna"],
+        ["Antarmuka", "Sering hanya CLI, tanpa GUI", "GUI lengkap"],
+        ["Pengguna", "Multi-user dengan hak akses ketat", "Umumnya satu pengguna aktif"],
+        ["Operasional", "Menyala 24 jam dan harus stabil", "Dinyalakan saat dipakai"],
+        ["Fitur utama", "Layanan jaringan, keamanan, remote", "Aplikasi harian dan multimedia"]
+      ] } }
+    ],
+    ingat: [
+      "Kata kunci OS jaringan: **melayani banyak client**, layanan jaringan, multi-user, stabil, berjalan terus.",
+      "Server tidak harus memakai GUI. Mode teks (CLI) lebih ringan dan hemat sumber daya.",
+      "Perbedaannya ada pada **tujuan rancangan**, bukan pada merek atau harga."
+    ],
+    q: {
+      s: "Perbedaan utama sistem operasi jaringan (server) dengan sistem operasi desktop adalah...",
+      o: [
+        "Sistem operasi jaringan dirancang untuk melayani banyak client dengan layanan jaringan, sedangkan sistem operasi desktop untuk satu pengguna",
+        "Sistem operasi jaringan hanya dapat dipakai tanpa koneksi internet",
+        "Sistem operasi desktop selalu lebih aman daripada sistem operasi jaringan",
+        "Sistem operasi jaringan tidak mendukung banyak pengguna sekaligus"
+      ],
+      w: "OS jaringan dibuat untuk menyediakan layanan (web, database, file, DNS) kepada banyak client sekaligus dan mendukung multi-user. OS desktop dibuat untuk dipakai satu pengguna."
+    }
+  },
+  // 2
+  {
+    judul: "Kelompok sistem operasi jaringan (server)",
+    lv: "C1 Mengingat",
+    ind: "Peserta didik dapat mengidentifikasi kelompok sistem operasi yang termasuk sistem operasi jaringan (server).",
+    b: [
+      "Sistem operasi jaringan terbagi dalam beberapa keluarga besar. Hafalkan contoh dari tiap keluarga.",
+      { t: { head: ["Keluarga", "Contoh"], rows: [
+        ["Linux keluarga Debian", "Debian, Ubuntu Server"],
+        ["Linux keluarga Red Hat", "Red Hat Enterprise Linux (RHEL), CentOS, Rocky Linux, AlmaLinux"],
+        ["Microsoft", "Windows Server (2016, 2019, 2022)"],
+        ["Unix / BSD", "FreeBSD, OpenBSD"]
+      ] } },
+      "Yang **bukan** sistem operasi jaringan: Windows 10/11 dan macOS (desktop), Android dan iOS (mobile).",
+      "Kisi-kisi ini menyebut [[/etc/network/interfaces]], file khas Debian/Ubuntu, jadi contoh perintah di halaman ini memakai Debian/Ubuntu Server."
+    ],
+    ingat: [
+      "Tiga nama yang paling sering keluar: **Debian, Ubuntu Server, Windows Server**.",
+      "Windows 10/11, macOS, Android, iOS bukan sistem operasi server.",
+      "Satu kelompok jawaban harus berisi **semua** anggota yang berupa OS server, bukan campuran."
+    ],
+    q: {
+      s: "Kelompok sistem operasi berikut yang seluruhnya merupakan sistem operasi jaringan (server) adalah...",
+      o: [
+        "Debian Server, Ubuntu Server, Windows Server",
+        "Windows 10, Debian Server, Android",
+        "macOS, Windows 11, Ubuntu Desktop",
+        "Android, iOS, Windows Server"
+      ],
+      w: "Debian Server, Ubuntu Server, dan Windows Server semuanya OS jaringan. Pilihan lain bercampur dengan OS desktop (Windows 10/11, macOS, Ubuntu Desktop) atau OS mobile (Android, iOS)."
+    }
+  },
+  // 3
+  {
+    judul: "Mode adapter jaringan: akses server virtual dari LAN",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan kebutuhan akses server virtual dari jaringan LAN, peserta didik dapat menganalisis mode adapter jaringan VirtualBox yang tepat.",
+    b: [
+      "VirtualBox menyediakan beberapa mode adapter jaringan untuk mesin virtual (VM). Pilih mode dengan melihat **siapa yang harus bisa mengakses siapa**.",
+      { t: VBOX },
+      "**Bridged Adapter** membuat VM tampil seperti komputer fisik lain di LAN. VM memakai kartu jaringan host dan mendapat alamat IP dari segmen yang sama dengan LAN (dari DHCP atau IP statis satu subnet). Karena itu komputer client lain di LAN dapat mengakses server di dalam VM.",
+      "Pada **NAT**, VM berada di jaringan privat milik VirtualBox. VM bisa keluar ke internet, tetapi komputer lain tidak bisa menghubungi VM kecuali memakai port forwarding."
+    ],
+    ingat: [
+      "Server virtual harus diakses dari LAN: **Bridged Adapter**.",
+      "Pada Bridged, pilih kartu jaringan fisik yang benar dan pastikan IP VM satu subnet dengan LAN.",
+      "NAT cocok untuk VM yang hanya butuh internet (misalnya untuk apt install)."
+    ],
+    q: {
+      s: "Sebuah server web berjalan pada VM VirtualBox. Server tersebut harus dapat diakses oleh komputer client lain di jaringan LAN sekolah. Mode adapter jaringan yang tepat adalah...",
+      o: ["Bridged Adapter", "NAT", "Host-only Adapter", "Internal Network"],
+      w: "Hanya Bridged Adapter yang menempatkan VM pada segmen yang sama dengan LAN sehingga komputer lain dapat menjangkaunya. NAT menyembunyikan VM, Host-only hanya untuk host dan VM, Internal Network hanya antar VM."
+    }
+  },
+  // 4
+  {
+    judul: "Mode adapter jaringan: jaringan uji coba host dan VM",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan kebutuhan jaringan uji coba antara host dan mesin virtual, peserta didik dapat menganalisis mode adapter VirtualBox yang sesuai.",
+    b: [
+      "**Host-only Adapter** membuat jaringan privat virtual yang hanya menghubungkan komputer host dengan VM. Host dan VM bisa saling berkomunikasi. Komputer lain di LAN tidak bisa menjangkau VM, dan VM sendiri tidak punya akses internet kecuali diberi adapter tambahan.",
+      "Mode ini cocok untuk lab uji coba yang aman: kamu dapat menguji SSH, web, atau database dari host ke VM tanpa mengganggu jaringan sekolah. Alamat bawaan VirtualBox biasanya 192.168.56.0/24 dengan host di 192.168.56.1.",
+      { t: VBOX },
+      "Susunan yang umum dipakai di praktik: **Adapter 1 = NAT** (untuk internet) dan **Adapter 2 = Host-only** (untuk akses dari host)."
+    ],
+    ingat: [
+      "Host-only = hanya **host dan VM** yang saling terhubung, terisolasi dari LAN.",
+      "Internal Network = hanya antar VM, host **tidak** ikut.",
+      "Kalau VM butuh internet sekaligus bisa diakses host, pakai dua adapter: NAT dan Host-only."
+    ],
+    q: {
+      s: "Kamu ingin membuat jaringan uji coba yang terisolasi sehingga hanya komputer host dan mesin virtual yang dapat saling berkomunikasi. Mode adapter yang paling sesuai adalah...",
+      o: ["Host-only Adapter", "Bridged Adapter", "NAT", "Internal Network"],
+      w: "Host-only menghubungkan host dengan VM dan mengisolasi keduanya dari LAN. Internal Network tidak mengikutsertakan host, Bridged membuka VM ke LAN, NAT tidak memberi host akses langsung ke VM."
+    }
+  },
+  // 5
+  {
+    judul: "Fungsi partisi swap",
+    lv: "C2 Memahami",
+    ind: "Peserta didik dapat menjelaskan fungsi partisi swap pada instalasi Linux.",
+    b: [
+      "**Swap** adalah ruang di harddisk yang dipakai sebagai memori cadangan (memori virtual) ketika RAM hampir penuh. Kernel memindahkan data yang jarang dipakai dari RAM ke swap supaya RAM bisa dipakai oleh proses lain. Swap juga dibutuhkan agar fitur hibernasi bisa menyimpan isi RAM.",
+      "Swap lebih lambat daripada RAM karena berada di disk. Saat instalasi, swap dibuat sebagai partisi tersendiri (atau berupa swap file).",
+      "Skema partisi yang umum saat instalasi: [[/]] (root, wajib), swap, dan opsional [[/home]] atau [[/boot]].",
+      { c: [{ l: "Memeriksa swap", t: `free -h
+swapon --show` }] }
+    ],
+    ingat: [
+      "Swap = **memori virtual di disk** yang dipakai saat RAM penuh.",
+      "Swap bukan tempat file konfigurasi, file pengguna, atau log.",
+      "Lebih lambat dari RAM, jadi bukan pengganti RAM."
+    ],
+    q: {
+      s: "Fungsi partisi swap pada instalasi Linux adalah...",
+      o: [
+        "Sebagai memori virtual cadangan ketika RAM penuh",
+        "Menyimpan file konfigurasi sistem dan layanan",
+        "Menyimpan data dan dokumen milik pengguna",
+        "Menyimpan catatan log layanan"
+      ],
+      w: "Swap memperluas kapasitas memori dengan memakai ruang disk. Konfigurasi ada di /etc, data pengguna di /home, log di /var/log."
+    }
+  },
+  // 6
+  {
+    judul: "Direktori file konfigurasi sistem dan layanan",
+    lv: "C2 Memahami",
+    ind: "Peserta didik dapat menentukan direktori penyimpanan file konfigurasi sistem dan layanan pada Linux.",
+    b: [
+      "Linux memakai satu pohon direktori yang berpangkal di [[/]] (root). Setiap direktori punya fungsi tetap.",
+      { t: { head: ["Direktori", "Isi"], rows: [
+        ["[[/etc]]", "**File konfigurasi** sistem dan layanan"],
+        ["[[/var/log]]", "File log"],
+        ["[[/home]]", "Direktori pribadi pengguna"],
+        ["[[/root]]", "Direktori pribadi user root"],
+        ["[[/bin]], [[/sbin]], [[/usr/bin]]", "Program dan perintah"],
+        ["[[/boot]]", "Kernel dan bootloader"],
+        ["[[/dev]]", "File perangkat (disk, terminal)"],
+        ["[[/tmp]]", "File sementara"],
+        ["[[/var]]", "Data yang berubah-ubah (log, web, mail)"],
+        ["[[/mnt]], [[/media]]", "Titik mount disk dan flashdisk"],
+        ["[[/proc]]", "Informasi proses dan kernel (virtual)"]
+      ] } },
+      "Contoh file konfigurasi yang wajib dikenal:",
+      { t: { head: ["File", "Fungsi"], rows: [
+        ["[[/etc/network/interfaces]]", "Konfigurasi IP address"],
+        ["[[/etc/resolv.conf]]", "Konfigurasi DNS client"],
+        ["[[/etc/ssh/sshd_config]]", "Konfigurasi SSH server"],
+        ["[[/etc/apache2/apache2.conf]]", "Konfigurasi web server Apache"],
+        ["[[/etc/samba/smb.conf]]", "Konfigurasi Samba"],
+        ["[[/etc/passwd]]", "Daftar user"],
+        ["[[/etc/hosts]]", "Pemetaan nama host lokal"]
+      ] } }
+    ],
+    ingat: [
+      "**/etc = konfigurasi.** Semua file pengaturan sistem dan layanan ada di sini.",
+      "Dua direktori yang sering tertukar: /etc (konfigurasi) dan /var/log (log).",
+      "File konfigurasi umumnya berupa teks biasa dan diedit dengan nano atau vim."
+    ],
+    q: {
+      s: "Layanan SSH, Apache, dan Samba menyimpan file konfigurasinya pada direktori...",
+      o: ["/etc", "/var/log", "/home", "/tmp"],
+      mono: true,
+      w: "File konfigurasi sistem dan layanan berada di /etc, misalnya /etc/ssh/sshd_config, /etc/apache2/apache2.conf, dan /etc/samba/smb.conf."
+    }
+  },
+  // 7
+  {
+    judul: "Direktori file log",
+    lv: "C2 Memahami",
+    ind: "Disajikan kebutuhan pemeriksaan error layanan, peserta didik dapat menentukan direktori penyimpanan file log pada Linux.",
+    b: [
+      "Log adalah catatan kejadian dan pesan error dari sistem dan layanan. Saat sebuah layanan gagal berjalan, log adalah tempat pertama yang diperiksa. Semua log disimpan di **[[/var/log]]**.",
+      { t: { head: ["File log", "Isi"], rows: [
+        ["[[/var/log/syslog]]", "Log umum sistem"],
+        ["[[/var/log/auth.log]]", "Login, sudo, dan SSH"],
+        ["[[/var/log/kern.log]]", "Pesan kernel"],
+        ["[[/var/log/dpkg.log]]", "Riwayat pemasangan paket"],
+        ["[[/var/log/apache2/error.log]]", "Error web server Apache"],
+        ["[[/var/log/apache2/access.log]]", "Catatan akses ke web"]
+      ] } },
+      { c: [{ l: "Membaca log", t: `tail -n 50 /var/log/syslog
+tail -f /var/log/apache2/error.log
+journalctl -u apache2 -n 50` }] },
+      "[[tail -f]] menampilkan log secara langsung saat baris baru ditulis. [[journalctl -u nama-layanan]] membaca log layanan lewat systemd."
+    ],
+    ingat: [
+      "**/var/log = log.** /etc = konfigurasi. Jangan tertukar.",
+      "Layanan gagal start: jalankan [[systemctl status]], lalu baca log di /var/log.",
+      "Pantau log secara langsung dengan [[tail -f]]."
+    ],
+    q: {
+      s: "Web server Apache gagal berjalan dan administrator ingin memeriksa pesan error-nya. File log layanan tersebut tersimpan pada direktori...",
+      o: ["/var/log", "/etc", "/bin", "/dev"],
+      mono: true,
+      w: "Log layanan disimpan di /var/log, misalnya /var/log/apache2/error.log. /etc untuk konfigurasi, /bin untuk perintah, /dev untuk file perangkat."
+    }
+  },
+  // 8
+  {
+    judul: "Perintah cd dan pwd",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan rangkaian perintah cd, peserta didik dapat menganalisis direktori aktif yang ditampilkan perintah pwd.",
+    b: [
+      "[[pwd]] (print working directory) menampilkan direktori aktif. [[cd]] (change directory) berpindah direktori. Path **absolut** diawali [[/]] dan dihitung dari root. Path **relatif** dihitung dari direktori aktif.",
+      { t: { head: ["Perintah", "Arti"], rows: [
+        ["[[cd /var/log]]", "Pindah ke path absolut /var/log"],
+        ["[[cd log]]", "Pindah ke subdirektori log di direktori aktif (relatif)"],
+        ["[[cd ..]]", "Naik satu tingkat ke direktori induk"],
+        ["[[cd ../..]]", "Naik dua tingkat"],
+        ["[[cd ~]] atau [[cd]]", "Ke direktori home pengguna"],
+        ["[[cd -]]", "Kembali ke direktori sebelumnya"],
+        ["[[cd /]]", "Ke direktori root"]
+      ] } },
+      "Cara menganalisis: tulis posisi setelah **setiap** perintah. Jangan langsung menebak hasil akhir."
+    ],
+    ingat: [
+      "[[..]] = direktori induk, [[.]] = direktori saat ini, [[~]] = home.",
+      "[[cd ../..]] naik **dua** tingkat.",
+      "Path diawali [[/]] itu absolut dan tidak dipengaruhi posisi sekarang."
+    ],
+    q: {
+      s: "Perhatikan rangkaian perintah berikut yang dijalankan berurutan:",
+      code: `cd /etc/apache2
+cd sites-available
+cd ../..
+pwd`,
+      cl: "Terminal",
+      s2: "Hasil yang ditampilkan perintah pwd adalah...",
+      o: ["/etc", "/etc/apache2", "/etc/apache2/sites-available", "/"],
+      mono: true,
+      w: "cd /etc/apache2 membawa ke /etc/apache2. cd sites-available menjadi /etc/apache2/sites-available. cd ../.. naik dua tingkat: pertama ke /etc/apache2, kedua ke /etc. Jadi pwd menampilkan /etc."
+    }
+  },
+  // 9
+  {
+    judul: "Perintah mkdir untuk direktori bertingkat",
+    lv: "C3 Menerapkan",
+    ind: "Peserta didik dapat menerapkan perintah mkdir dengan opsi yang tepat untuk membuat direktori bertingkat.",
+    b: [
+      "[[mkdir]] membuat direktori. Tanpa opsi, [[mkdir]] hanya bisa membuat satu tingkat dan gagal bila direktori induknya belum ada. Opsi **[[-p]]** (parents) membuat seluruh tingkat sekaligus.",
+      { c: [{ l: "Contoh", t: `mkdir backup
+mkdir -p data/backup/2026
+mkdir -p /var/www/situs/gambar
+mkdir -m 755 publik
+mkdir -v laporan` }] },
+      { t: { head: ["Opsi", "Fungsi"], rows: [
+        ["[[-p]]", "Buat direktori bertingkat dan tidak error bila sudah ada"],
+        ["[[-m]]", "Atur hak akses saat dibuat, misalnya [[-m 755]]"],
+        ["[[-v]]", "Tampilkan pesan untuk setiap direktori yang dibuat"]
+      ] } },
+      "Tanpa [[-p]], perintah [[mkdir data/backup/2026]] menghasilkan error [[No such file or directory]] jika folder [[data]] belum ada."
+    ],
+    ingat: [
+      "Direktori bertingkat: **[[mkdir -p]]**.",
+      "-p dari kata *parents* (induk).",
+      "Menghapus direktori kosong: [[rmdir]]. Menghapus beserta isinya: [[rm -r]]."
+    ],
+    q: {
+      s: "Perintah yang tepat untuk membuat direktori bertingkat data/backup/2026 sekaligus, termasuk direktori induknya, adalah...",
+      o: ["mkdir -p data/backup/2026", "mkdir -r data/backup/2026", "mkdir -d data/backup/2026", "mkdir -a data/backup/2026"],
+      mono: true,
+      w: "Opsi -p (parents) membuat seluruh tingkat direktori sekaligus. Opsi -r, -d, dan -a tidak dikenal oleh mkdir untuk keperluan ini."
+    }
+  },
+  // 10
+  {
+    judul: "Perintah mv dan akibatnya",
+    lv: "C3 Menerapkan",
+    ind: "Disajikan perintah mv, peserta didik dapat menentukan akibat dari perintah tersebut.",
+    b: [
+      "[[mv sumber tujuan]] punya dua fungsi: **memindahkan** file atau direktori, dan **mengganti nama** (rename). Setelah dipindahkan, file **tidak ada lagi** di lokasi asal.",
+      { t: { head: ["Perintah", "Akibat"], rows: [
+        ["[[mv laporan.txt arsip/]]", "laporan.txt pindah ke folder arsip, hilang dari lokasi asal"],
+        ["[[mv laporan.txt baru.txt]]", "Rename menjadi baru.txt di folder yang sama"],
+        ["[[mv laporan.txt arsip/final.txt]]", "Pindah sekaligus ganti nama"]
+      ] } },
+      "Bedakan dengan perintah lain: [[cp]] **menyalin** (file asal tetap ada), [[mv]] **memindahkan** (file asal hilang), [[rm]] **menghapus**.",
+      { t: { head: ["Perintah dasar", "Fungsi"], rows: [
+        ["[[ls]], [[ls -l]], [[ls -a]]", "Daftar isi direktori, detail, termasuk file tersembunyi"],
+        ["[[touch file]]", "Membuat file kosong"],
+        ["[[cat file]]", "Menampilkan isi file"],
+        ["[[cp a b]], [[cp -r dir1 dir2]]", "Menyalin file, menyalin direktori"],
+        ["[[rm file]], [[rm -r dir]]", "Menghapus file, menghapus direktori beserta isinya"],
+        ["[[nano file]]", "Mengedit file teks"]
+      ] } },
+      "Hati-hati: jika nama tujuan sudah ada, [[mv]] **menimpanya** tanpa bertanya. Opsi [[-i]] meminta konfirmasi lebih dulu."
+    ],
+    ingat: [
+      "mv = pindah **atau** ganti nama. cp = salin. rm = hapus.",
+      "Tujuan berupa folder yang sudah ada: file dipindah **ke dalam** folder itu.",
+      "Tujuan berupa nama baru: file hanya diganti namanya."
+    ],
+    q: {
+      s: "Di direktori aktif sudah ada folder bernama arsip. Dijalankan perintah berikut:",
+      code: "mv catatan.txt arsip/",
+      cl: "Terminal",
+      s2: "Akibat dari perintah tersebut adalah...",
+      o: [
+        "catatan.txt berpindah ke folder arsip dan tidak ada lagi di lokasi semula",
+        "catatan.txt disalin ke folder arsip dan tetap ada di lokasi semula",
+        "catatan.txt dihapus dari sistem",
+        "catatan.txt diganti namanya menjadi arsip"
+      ],
+      w: "Karena tujuan adalah folder yang sudah ada, mv memindahkan file ke dalamnya. File asal hilang dari lokasi semula. Menyalin memakai cp, menghapus memakai rm."
+    }
+  },
+  // 11
+  {
+    judul: "Pesan error saat instalasi paket",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan pesan error saat instalasi paket, peserta didik dapat menganalisis penyebab dan solusinya.",
+    b: [
+      "Di Debian/Ubuntu, paket dikelola dengan **apt**. Urutan kerja yang benar:",
+      { c: [{ l: "Alur apt", t: `sudo apt update          # perbarui daftar paket dari repository
+sudo apt install apache2 # pasang paket
+sudo apt remove apache2  # hapus paket
+sudo apt upgrade         # perbarui paket terpasang` }] },
+      "Baca pesan error dari **kata kuncinya**:",
+      { t: { head: ["Pesan error", "Penyebab", "Solusi"], rows: [
+        ["[[Permission denied ... are you root?]]", "Perintah dijalankan tanpa hak root", "Pakai [[sudo]] atau login sebagai root"],
+        ["[[Unable to locate package xxx]]", "Daftar paket belum diperbarui, nama paket salah, atau repository belum ada", "[[sudo apt update]], periksa nama paket dan [[/etc/apt/sources.list]]"],
+        ["[[Temporary failure resolving ...]]", "DNS atau internet bermasalah", "Cek [[ping]] dan [[/etc/resolv.conf]]"],
+        ["[[Could not get lock /var/lib/dpkg/lock]]", "Ada proses apt/dpkg lain yang sedang berjalan", "Tunggu sampai proses itu selesai"]
+      ] } }
+    ],
+    ingat: [
+      "**Permission denied + are you root?** berarti butuh sudo.",
+      "**Unable to locate package** berarti jalankan apt update dulu.",
+      "Gagal mengunduh paket: periksa koneksi dan DNS."
+    ],
+    q: {
+      s: "Seorang siswa menjalankan perintah pemasangan paket dan mendapat keluaran berikut:",
+      code: `$ apt install apache2
+E: Could not open lock file /var/lib/dpkg/lock-frontend - open (13: Permission denied)
+E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), are you root?`,
+      cl: "Terminal",
+      s2: "Penyebab error dan solusinya adalah...",
+      o: [
+        "Perintah dijalankan tanpa hak root, solusinya memakai sudo apt install apache2",
+        "Paket apache2 tidak tersedia di internet, solusinya mengganti nama paket",
+        "Harddisk rusak, solusinya memformat ulang disk",
+        "Kabel jaringan terputus, solusinya mengganti kabel"
+      ],
+      w: "Pesan 'Permission denied' dan 'are you root?' menunjukkan perintah dijalankan oleh user biasa. Solusinya menambahkan sudo di depan perintah."
+    }
+  },
+  // 12
+  {
+    judul: "Menambahkan user ke grup sudo dengan usermod",
+    lv: "C3 Menerapkan",
+    ind: "Disajikan kebutuhan menambahkan user ke grup sudo, peserta didik dapat menerapkan perintah usermod dengan opsi yang tepat.",
+    b: [
+      "User yang menjadi anggota grup **sudo** (Debian/Ubuntu) boleh menjalankan perintah administrator lewat [[sudo]]. Pada keluarga Red Hat grup ini bernama [[wheel]].",
+      { c: [{ l: "Menambahkan user ke grup", t: `sudo adduser budi
+sudo usermod -aG sudo budi
+groups budi
+id budi` }] },
+      "Dua opsi harus dipakai **bersama**: **[[-a]]** (append, menambahkan) dan **[[-G]]** (grup tambahan). Jika hanya memakai [[-G]], daftar grup tambahan milik user **diganti**, sehingga keanggotaan grup lain hilang.",
+      { t: { head: ["Perintah", "Fungsi"], rows: [
+        ["[[adduser budi]]", "Membuat user baru (interaktif)"],
+        ["[[useradd -m budi]]", "Membuat user baru dengan direktori home"],
+        ["[[passwd budi]]", "Mengatur atau mengganti password"],
+        ["[[usermod -aG grup budi]]", "Menambahkan budi ke grup tanpa menghapus grup lain"],
+        ["[[userdel -r budi]]", "Menghapus user beserta home-nya"],
+        ["[[groupadd tim]]", "Membuat grup baru"]
+      ] } },
+      "User perlu logout lalu login lagi agar keanggotaan grup baru berlaku."
+    ],
+    ingat: [
+      "Rumus: **[[usermod -aG sudo namauser]]**.",
+      "**-a** tanpa lupa. Tanpa -a, grup lama terhapus.",
+      "Cek hasilnya dengan [[groups namauser]] atau [[id namauser]]."
+    ],
+    q: {
+      s: "Administrator ingin menambahkan user budi ke grup sudo tanpa menghapus keanggotaannya di grup lain. Perintah yang tepat adalah...",
+      o: ["usermod -aG sudo budi", "usermod -G sudo budi", "useradd -aG sudo budi", "groupadd sudo budi"],
+      mono: true,
+      w: "usermod -aG menambahkan (append) user ke grup. usermod -G tanpa -a menimpa grup tambahan. useradd membuat user baru, groupadd membuat grup baru."
+    }
+  },
+  // 13
+  {
+    judul: "Membaca hak akses dari ls -l",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan output perintah ls -l, peserta didik dapat menganalisis hak akses pemilik, grup, dan user lain.",
+    b: [
+      "[[ls -l]] menampilkan detail file. Sepuluh karakter pertama menyusun tipe file dan tiga set hak akses: **pemilik (user)**, **grup**, dan **user lain (others)**.",
+      { c: [{ l: "Struktur satu baris", t: `-rwxr-xr-- 1 budi guru 2048 Dec 1 10:00 skrip.sh
+│└┬┘└┬┘└┬┘   │    │
+│ │  │  │    │    └─ grup pemilik
+│ │  │  │    └────── user pemilik
+│ │  │  └─────────── hak akses other (user lain)
+│ │  └────────────── hak akses grup
+│ └───────────────── hak akses pemilik (user)
+└─────────────────── tipe: - file, d direktori, l link` }] },
+      { t: { head: ["Huruf", "Arti", "Nilai"], rows: [
+        ["[[r]]", "read (baca)", "4"],
+        ["[[w]]", "write (tulis)", "2"],
+        ["[[x]]", "execute (jalankan)", "1"],
+        ["[[-]]", "tidak ada hak itu", "0"]
+      ] } },
+      "Urutan membaca selalu sama: **pemilik, grup, other**. Karakter pertama [[d]] berarti direktori."
+    ],
+    ingat: [
+      "Pecah menjadi tiga bagian tiga huruf: **rwx | r-x | r--**.",
+      "Nama pertama setelah angka = pemilik, nama kedua = grup.",
+      "Pada direktori, [[x]] berarti boleh masuk (cd) ke dalamnya."
+    ],
+    q: {
+      s: "Perhatikan keluaran perintah ls -l berikut:",
+      code: "-rwxr-xr-- 1 budi guru 2048 Dec 1 10:00 skrip.sh",
+      cl: "Terminal",
+      s2: "Pernyataan yang benar mengenai file tersebut adalah...",
+      o: [
+        "Budi dapat membaca, menulis, dan menjalankan. Anggota grup guru dapat membaca dan menjalankan. User lain hanya dapat membaca",
+        "Budi hanya dapat membaca. Grup guru dapat menulis. User lain dapat menjalankan",
+        "Semua user dapat membaca, menulis, dan menjalankan",
+        "Guru adalah pemilik file dan budi adalah grupnya"
+      ],
+      w: "rwxr-xr-- dibaca pemilik rwx (baca, tulis, jalankan), grup r-x (baca, jalankan), other r-- (baca saja). Nama pertama budi adalah pemilik dan guru adalah grup."
+    }
+  },
+  // 14
+  {
+    judul: "chmod format angka",
+    lv: "C3 Menerapkan",
+    ind: "Disajikan kebutuhan hak akses rw-r--r--, peserta didik dapat menerapkan perintah chmod dalam format angka.",
+    b: [
+      "Setiap hak punya nilai: **r = 4, w = 2, x = 1**. Jumlahkan nilai untuk setiap set (pemilik, grup, other), sehingga hasilnya tiga digit.",
+      { t: { head: ["Angka", "Huruf", "Hitungan"], rows: [
+        ["7", "rwx", "4+2+1"],
+        ["6", "rw-", "4+2"],
+        ["5", "r-x", "4+1"],
+        ["4", "r--", "4"],
+        ["3", "-wx", "2+1"],
+        ["2", "-w-", "2"],
+        ["1", "--x", "1"],
+        ["0", "---", "tanpa hak"]
+      ] } },
+      "Contoh soal: **rw-r--r--** dipecah menjadi rw- | r-- | r-- = 6 | 4 | 4 = **644**.",
+      { c: [{ l: "Contoh", t: `chmod 644 file.txt      # rw-r--r--
+chmod 755 skrip.sh      # rwxr-xr-x
+chmod 600 rahasia.txt   # rw-------
+chmod -R 755 /var/www/html` }] }
+    ],
+    ingat: [
+      "**644** = rw-r--r-- (file biasa). **755** = rwxr-xr-x (direktori dan skrip).",
+      "**600** = hanya pemilik yang boleh baca dan tulis. **777** = semua boleh semua (berbahaya).",
+      "Bentuk huruf juga bisa dipakai: [[chmod u+x file]], [[chmod go-w file]]."
+    ],
+    q: {
+      s: "Sebuah file harus memiliki hak akses rw-r--r--. Perintah chmod dalam format angka yang tepat adalah...",
+      o: ["chmod 644 file.txt", "chmod 755 file.txt", "chmod 664 file.txt", "chmod 600 file.txt"],
+      mono: true,
+      w: "rw- = 4+2 = 6, r-- = 4, r-- = 4, sehingga 644. 755 berarti rwxr-xr-x, 664 berarti rw-rw-r--, 600 berarti rw-------."
+    }
+  },
+  // 15
+  {
+    judul: "chown dengan format user:grup",
+    lv: "C3 Menerapkan",
+    ind: "Disajikan kebutuhan perpindahan kepemilikan file, peserta didik dapat menerapkan perintah chown dengan format user:grup yang benar.",
+    b: [
+      "[[chown]] (change owner) mengubah pemilik file. Formatnya **[[chown user:grup file]]**, dengan user di depan titik dua dan grup di belakang. Perintah ini butuh hak root, jadi biasanya memakai [[sudo]].",
+      { c: [{ l: "Contoh", t: `sudo chown budi index.php             # ganti pemilik saja
+sudo chown budi:guru index.php        # pemilik budi, grup guru
+sudo chown :guru index.php            # ganti grup saja
+sudo chown -R www-data:www-data /var/www/html   # rekursif
+sudo chgrp guru index.php             # ganti grup dengan chgrp` }] },
+      "Bedakan: [[chown]] mengubah **kepemilikan**, [[chmod]] mengubah **hak akses**. Opsi [[-R]] menerapkan perubahan ke seluruh isi direktori."
+    ],
+    ingat: [
+      "Urutan: **user dulu, grup kemudian** (user:grup).",
+      "chown = siapa pemiliknya. chmod = apa yang boleh dilakukan.",
+      "Folder web Apache biasanya dimiliki [[www-data:www-data]]."
+    ],
+    q: {
+      s: "File index.php harus dipindahkan kepemilikannya ke user budi dengan grup guru. Perintah yang benar adalah...",
+      o: [
+        "sudo chown budi:guru index.php",
+        "sudo chown guru:budi index.php",
+        "sudo chmod budi:guru index.php",
+        "sudo chgrp budi:guru index.php"
+      ],
+      mono: true,
+      w: "Format chown adalah user:grup, jadi budi:guru. guru:budi menukar urutan, chmod untuk hak akses (bukan pemilik), dan chgrp hanya menerima nama grup."
+    }
+  },
+  // 16
+  {
+    judul: "Dampak keamanan hak akses 777",
+    lv: "C5 Mengevaluasi",
+    ind: "Disajikan tindakan pemberian hak akses 777 pada folder website, peserta didik dapat mengevaluasi dampak keamanannya.",
+    b: [
+      "**777 = rwxrwxrwx**: pemilik, grup, dan siapa saja boleh membaca, menulis, dan menjalankan. Banyak pemula memakainya untuk 'menyelesaikan' error Permission denied. Itu memperbaiki gejalanya dan membuka celah keamanan.",
+      "Dampak pada folder website:",
+      "Siapa pun yang punya akses ke server (atau penyerang yang menembus satu aplikasi) dapat **mengubah, mengganti, atau menghapus** file website, menaruh skrip berbahaya (webshell), mengubah tampilan halaman (defacement), dan membaca file konfigurasi yang berisi password database.",
+      "Cara yang benar: tentukan **pemilik yang tepat** dan beri hak **seminimal mungkin** (prinsip least privilege).",
+      { t: { head: ["Objek", "Hak umum", "Angka"], rows: [
+        ["Direktori website", "rwxr-xr-x", "755"],
+        ["File website biasa", "rw-r--r--", "644"],
+        ["File konfigurasi berisi password", "rw-r-----", "640"],
+        ["Folder upload yang perlu ditulis server", "rwxrwxr-x dengan grup yang tepat", "775"]
+      ] } },
+      { c: [{ l: "Perbaikan yang aman", t: `sudo chown -R www-data:www-data /var/www/html
+sudo find /var/www/html -type d -exec chmod 755 {} \\;
+sudo find /var/www/html -type f -exec chmod 644 {} \\;` }] }
+    ],
+    ingat: [
+      "777 = **berbahaya** karena semua orang boleh menulis dan menjalankan.",
+      "Error Permission denied diperbaiki dengan **kepemilikan yang benar**, bukan membuka semua hak.",
+      "Standar aman: direktori **755**, file **644**."
+    ],
+    q: {
+      s: "Seorang admin mendapat error Permission denied pada websitenya, lalu menjalankan sudo chmod -R 777 /var/www/html. Penilaian yang paling tepat terhadap tindakan tersebut adalah...",
+      o: [
+        "Berbahaya karena semua user dapat mengubah dan menghapus file website. Seharusnya atur kepemilikan dan hak minimal, misalnya 755 untuk direktori dan 644 untuk file",
+        "Aman karena semua user hanya dapat membaca file website",
+        "Aman karena hak akses 777 hanya berlaku bagi user root",
+        "Tepat karena 777 adalah pengaturan standar yang direkomendasikan untuk semua website"
+      ],
+      w: "777 memberi hak tulis dan eksekusi kepada semua orang sehingga file website bisa diubah atau disusupi. Praktik aman: atur pemilik (misalnya www-data) lalu 755 untuk direktori dan 644 untuk file."
+    }
+  },
+  // 17
+  {
+    judul: "systemctl setelah mengubah konfigurasi layanan",
+    lv: "C3 Menerapkan",
+    ind: "Disajikan kasus perubahan file konfigurasi layanan, peserta didik dapat menerapkan perintah systemctl agar perubahan berlaku.",
+    b: [
+      "Layanan hanya membaca file konfigurasi saat **dijalankan**. Setelah file di [[/etc]] diedit, layanan harus dimuat ulang agar perubahan berlaku. Di sistem modern, layanan dikelola oleh **systemd** lewat perintah [[systemctl]].",
+      { t: { head: ["Perintah", "Fungsi"], rows: [
+        ["[[systemctl start apache2]]", "Menjalankan layanan sekarang"],
+        ["[[systemctl stop apache2]]", "Menghentikan layanan sekarang"],
+        ["[[systemctl restart apache2]]", "Stop lalu start. **Perubahan konfigurasi berlaku**"],
+        ["[[systemctl reload apache2]]", "Baca ulang konfigurasi tanpa memutus layanan (jika didukung)"],
+        ["[[systemctl status apache2]]", "Melihat status layanan"],
+        ["[[systemctl enable apache2]]", "Otomatis berjalan saat booting"],
+        ["[[systemctl disable apache2]]", "Tidak otomatis berjalan saat booting"],
+        ["[[systemctl daemon-reload]]", "Dipakai setelah file unit (.service) diubah"]
+      ] } },
+      { c: [{ l: "Alur kerja", t: `sudo nano /etc/apache2/apache2.conf
+sudo apache2ctl configtest        # cek sintaks
+sudo systemctl restart apache2    # terapkan perubahan
+sudo systemctl status apache2     # pastikan berjalan` }] }
+    ],
+    ingat: [
+      "Ubah konfigurasi lalu **restart** (atau reload) layanan.",
+      "start/stop mengatur kondisi **sekarang**. enable/disable mengatur kondisi saat **booting**.",
+      "Selalu cek status setelah restart untuk memastikan tidak ada error."
+    ],
+    q: {
+      s: "Setelah mengedit file konfigurasi apache2, administrator ingin agar perubahan tersebut berlaku. Perintah yang tepat adalah...",
+      o: ["sudo systemctl restart apache2", "sudo systemctl enable apache2", "sudo systemctl disable apache2", "sudo systemctl status apache2"],
+      mono: true,
+      w: "restart menghentikan lalu menjalankan ulang layanan sehingga konfigurasi baru dibaca. (reload juga bisa untuk Apache, tetapi tidak ada di pilihan.) enable/disable hanya mengatur status saat booting, status hanya menampilkan kondisi."
+    }
+  },
+  // 18
+  {
+    judul: "Layanan mati setelah server direstart",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan kasus layanan yang selalu mati setelah server direstart, peserta didik dapat menganalisis perintah systemctl yang tepat.",
+    b: [
+      "Dua hal berbeda sering tertukar:",
+      { t: { head: ["Perintah", "Kapan berlaku"], rows: [
+        ["[[start]] / [[stop]]", "Mengatur layanan **sekarang** (sesi berjalan)"],
+        ["[[enable]] / [[disable]]", "Mengatur apakah layanan **otomatis jalan saat booting**"]
+      ] } },
+      "Gejala 'layanan normal setelah dijalankan manual, tetapi mati setiap server direstart' berarti layanan **belum di-enable**. Layanan perlu didaftarkan agar ikut berjalan saat boot.",
+      { c: [{ l: "Solusi", t: `sudo systemctl enable apache2          # aktif saat booting
+sudo systemctl enable --now apache2    # enable sekaligus start
+systemctl is-enabled apache2           # cek: enabled / disabled` }] }
+    ],
+    ingat: [
+      "Mati setelah reboot: **[[systemctl enable]]**.",
+      "[[enable --now]] = enable dan start dalam satu perintah.",
+      "Cek dengan [[systemctl is-enabled nama-layanan]]."
+    ],
+    q: {
+      s: "Layanan apache2 berjalan normal setelah dijalankan manual, tetapi selalu mati setiap server direstart. Perintah systemctl yang tepat agar layanan otomatis berjalan saat booting adalah...",
+      o: ["sudo systemctl enable apache2", "sudo systemctl start apache2", "sudo systemctl reload apache2", "sudo systemctl disable apache2"],
+      mono: true,
+      w: "Masalahnya ada pada startup otomatis, sehingga dibutuhkan enable. start hanya menjalankan sekarang, reload memuat ulang konfigurasi, disable justru mematikan startup otomatis."
+    }
+  },
+  // 19
+  {
+    judul: "Membaca output systemctl status",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan output systemctl status, peserta didik dapat menganalisis kondisi layanan yang ditampilkan.",
+    b: [
+      "Output [[systemctl status]] punya dua baris kunci: **Loaded** dan **Active**.",
+      { t: { head: ["Bagian", "Nilai", "Artinya"], rows: [
+        ["Loaded", "[[enabled]]", "Otomatis berjalan saat booting"],
+        ["Loaded", "[[disabled]]", "Tidak otomatis berjalan saat booting"],
+        ["Active", "[[active (running)]]", "Sedang berjalan"],
+        ["Active", "[[inactive (dead)]]", "Tidak berjalan (berhenti)"],
+        ["Active", "[[failed]]", "Gagal berjalan, cek log"],
+        ["Active", "[[activating]]", "Sedang proses start"]
+      ] } },
+      { c: [{ l: "Contoh output", t: `● ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/lib/systemd/system/ssh.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-12-07 08:10:22 WIB; 5min ago
+   Main PID: 612 (sshd)` }] },
+      "Baca **Loaded** untuk status booting dan **Active** untuk status sekarang. Keduanya bisa berbeda."
+    ],
+    ingat: [
+      "Loaded = enabled/disabled (saat boot). Active = running/dead/failed (sekarang).",
+      "[[failed]]: baca baris log di bawah output atau jalankan [[journalctl -u nama-layanan]].",
+      "Tombol [[q]] keluar dari tampilan status."
+    ],
+    q: {
+      s: "Perhatikan keluaran perintah systemctl status apache2 berikut:",
+      code: `● apache2.service - The Apache HTTP Server
+     Loaded: loaded (/lib/systemd/system/apache2.service; disabled; preset: enabled)
+     Active: active (running) since Mon 2026-12-07 08:10:22 WIB; 5min ago
+   Main PID: 1042 (apache2)`,
+      cl: "Terminal",
+      s2: "Kesimpulan yang benar adalah...",
+      o: [
+        "Layanan sedang berjalan, tetapi tidak akan otomatis berjalan saat server booting",
+        "Layanan mati dan tidak dapat dijalankan",
+        "Layanan berjalan dan otomatis aktif saat server booting",
+        "Layanan gagal start karena error konfigurasi"
+      ],
+      w: "Active: active (running) berarti sedang berjalan. Loaded ... disabled berarti belum didaftarkan untuk otomatis start saat boot. Solusinya systemctl enable apache2."
+    }
+  },
+  // 20
+  {
+    judul: "Membaca file /etc/network/interfaces",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan isi file /etc/network/interfaces, peserta didik dapat menganalisis konfigurasi IP yang diterapkan.",
+    b: [
+      "Di Debian, pengaturan IP address disimpan di [[/etc/network/interfaces]]. Ada dua bentuk: **statis** (IP ditulis manual) dan **DHCP** (IP diberikan otomatis).",
+      { c: [
+        { l: "IP statis", t: `auto enp0s3
+iface enp0s3 inet static
+    address 192.168.10.2
+    netmask 255.255.255.0
+    gateway 192.168.10.1
+    dns-nameservers 8.8.8.8` },
+        { l: "IP otomatis (DHCP)", t: `auto enp0s3
+iface enp0s3 inet dhcp` }
+      ] },
+      { t: { head: ["Baris", "Arti"], rows: [
+        ["[[auto enp0s3]]", "Interface enp0s3 diaktifkan saat booting"],
+        ["[[inet static]] / [[inet dhcp]]", "IP manual / IP otomatis dari DHCP"],
+        ["[[address]]", "Alamat IP server"],
+        ["[[netmask]]", "Subnet mask (255.255.255.0 sama dengan /24)"],
+        ["[[gateway]]", "Alamat router, jalan keluar ke jaringan lain"],
+        ["[[dns-nameservers]]", "Alamat server DNS"]
+      ] } },
+      { c: [{ l: "Menerapkan dan memeriksa", t: `sudo systemctl restart networking
+ip a              # lihat IP
+ip route          # lihat gateway` }] }
+    ],
+    ingat: [
+      "**static** = diatur manual, **dhcp** = otomatis.",
+      "Address adalah IP server. Gateway adalah IP router. Jangan tertukar.",
+      "Netmask 255.255.255.0 = /24 (254 host)."
+    ],
+    q: {
+      s: "Perhatikan isi file /etc/network/interfaces berikut:",
+      code: `auto enp0s3
+iface enp0s3 inet static
+    address 192.168.10.2
+    netmask 255.255.255.0
+    gateway 192.168.10.1`,
+      cl: "/etc/network/interfaces",
+      s2: "Kesimpulan yang benar mengenai konfigurasi tersebut adalah...",
+      o: [
+        "Interface enp0s3 memakai IP statis 192.168.10.2 dengan netmask 255.255.255.0 dan gateway 192.168.10.1",
+        "Interface enp0s3 memperoleh IP otomatis dari DHCP",
+        "Gateway server adalah 192.168.10.2 dan IP server adalah 192.168.10.1",
+        "Jaringan memakai netmask 255.255.0.0 (/16)"
+      ],
+      w: "inet static berarti IP diatur manual. address adalah IP server (192.168.10.2), gateway adalah router (192.168.10.1), netmask 255.255.255.0 sama dengan /24."
+    }
+  },
+  // 21
+  {
+    judul: "Ping IP berhasil, nama domain gagal",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan kasus server yang dapat ping ke IP tetapi gagal ke nama domain, peserta didik dapat menganalisis file konfigurasi yang perlu diperiksa.",
+    b: [
+      "Ping ke **alamat IP berhasil** berarti koneksi jaringan dan gateway sudah benar. Ping ke **nama domain gagal** berarti masalahnya pada **DNS**, yaitu penerjemahan nama domain menjadi alamat IP.",
+      { c: [{ l: "Pola pemeriksaan", t: `ping -c 3 192.168.10.1   # gateway: berhasil
+ping -c 3 8.8.8.8        # internet lewat IP: berhasil
+ping -c 3 google.com     # nama domain: gagal -> masalah DNS
+cat /etc/resolv.conf     # periksa server DNS` }] },
+      "Isi file [[/etc/resolv.conf]] yang benar berisi alamat DNS server:",
+      { c: [{ l: "/etc/resolv.conf", t: `nameserver 8.8.8.8
+nameserver 1.1.1.1` }] },
+      "Urutan troubleshooting jaringan: interface sendiri, IP sendiri, gateway, IP internet, baru nama domain. Titik gagal pertama menunjukkan sumber masalahnya."
+    ],
+    ingat: [
+      "IP bisa, domain gagal: **DNS** dan file **/etc/resolv.conf**.",
+      "Alat uji DNS: [[nslookup google.com]] atau [[dig google.com]].",
+      "IP bisa tetapi internet tidak: periksa gateway. IP tidak bisa juga: periksa interface dan kabel."
+    ],
+    q: {
+      s: "Sebuah server dapat melakukan ping ke 8.8.8.8 tetapi gagal melakukan ping ke google.com. File konfigurasi yang perlu diperiksa adalah...",
+      o: ["/etc/resolv.conf", "/etc/fstab", "/etc/passwd", "/etc/hostname"],
+      mono: true,
+      w: "Ping IP berhasil tetapi nama domain gagal menandakan masalah DNS. Server DNS dikonfigurasi di /etc/resolv.conf. fstab untuk mounting disk, passwd untuk daftar user, hostname untuk nama komputer."
+    }
+  },
+  // 22
+  {
+    judul: "SSH dibandingkan Telnet untuk remote server",
+    lv: "C4 Menganalisis",
+    ind: "Peserta didik dapat menganalisis alasan penggunaan SSH dibandingkan Telnet untuk remote server.",
+    b: [
+      "Remote server berarti mengendalikan server dari komputer lain lewat jaringan. Dua protokol yang dibandingkan adalah **Telnet** dan **SSH** (Secure Shell).",
+      { t: { head: ["Aspek", "Telnet", "SSH"], rows: [
+        ["Port", "23", "22"],
+        ["Enkripsi", "**Tidak ada**, semua dikirim teks biasa", "**Terenkripsi** seluruhnya"],
+        ["Username dan password", "Terlihat jika disadap (sniffing)", "Terlindungi"],
+        ["Autentikasi", "Password", "Password atau kunci publik"],
+        ["Penggunaan sekarang", "Ditinggalkan", "Standar remote server"]
+      ] } },
+      "Alasan utama memilih SSH adalah **keamanan**. Jika seseorang menyadap jaringan, data Telnet (termasuk password) bisa dibaca langsung, sedangkan data SSH tidak bisa dibaca.",
+      { c: [{ l: "Memakai SSH", t: `sudo apt install openssh-server
+sudo systemctl status ssh
+ssh budi@192.168.10.2
+ssh -p 2222 budi@192.168.10.2   # jika port diubah` }] }
+    ],
+    ingat: [
+      "SSH **port 22**, Telnet **port 23**.",
+      "SSH **terenkripsi**, Telnet **teks biasa**.",
+      "Server: paket [[openssh-server]]. Client: perintah [[ssh]]."
+    ],
+    q: {
+      s: "Alasan utama SSH lebih dianjurkan daripada Telnet untuk meremote server adalah...",
+      o: [
+        "SSH mengenkripsi seluruh komunikasi termasuk username dan password, sedangkan Telnet mengirim data sebagai teks biasa",
+        "SSH memakai port 23 yang lebih cepat daripada Telnet",
+        "Telnet hanya dapat dipakai pada sistem operasi Windows",
+        "SSH tidak memerlukan username dan password sama sekali"
+      ],
+      w: "Keunggulan SSH adalah enkripsi sehingga password dan data tidak bisa dibaca penyadap. Telnet mengirim semuanya sebagai teks biasa. Port SSH adalah 22, bukan 23."
+    }
+  },
+  // 23
+  {
+    judul: "Dampak konfigurasi sshd_config",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan potongan konfigurasi sshd_config, peserta didik dapat menganalisis dampak konfigurasi terhadap akses remote.",
+    b: [
+      "File konfigurasi **SSH server** adalah [[/etc/ssh/sshd_config]] (dengan huruf d). Jangan tertukar dengan [[ssh_config]] untuk SSH client.",
+      { t: { head: ["Direktif", "Dampak"], rows: [
+        ["[[Port 2222]]", "SSH mendengarkan di port 2222, bukan 22"],
+        ["[[PermitRootLogin no]]", "User root tidak boleh login langsung lewat SSH"],
+        ["[[PasswordAuthentication no]]", "Login dengan password dimatikan, hanya kunci publik"],
+        ["[[AllowUsers admin]]", "Hanya user admin yang boleh login lewat SSH"],
+        ["[[MaxAuthTries 3]]", "Batas percobaan autentikasi per koneksi"]
+      ] } },
+      { c: [{ l: "Menerapkan perubahan", t: `sudo nano /etc/ssh/sshd_config
+sudo systemctl restart ssh
+ssh -p 2222 admin@192.168.10.2` }] },
+      "Setiap perubahan baru berlaku setelah layanan di-restart. Jika port diganti, client harus memakai opsi [[-p]] dan firewall harus mengizinkan port baru."
+    ],
+    ingat: [
+      "**PermitRootLogin no** = root tidak bisa login SSH (praktik keamanan yang baik).",
+      "**AllowUsers** = daftar putih user yang boleh login.",
+      "Ganti port ke angka lain mengurangi serangan otomatis ke port 22."
+    ],
+    q: {
+      s: "Perhatikan potongan konfigurasi /etc/ssh/sshd_config berikut:",
+      code: `Port 2222
+PermitRootLogin no
+AllowUsers admin`,
+      cl: "/etc/ssh/sshd_config",
+      s2: "Dampak konfigurasi tersebut terhadap akses remote adalah...",
+      o: [
+        "SSH berjalan di port 2222, user root tidak dapat login langsung, dan hanya user admin yang boleh login",
+        "SSH berjalan di port 22, user root boleh login, dan semua user boleh login",
+        "SSH dinonaktifkan sepenuhnya",
+        "SSH hanya menerima koneksi dari user root melalui port 2222"
+      ],
+      w: "Port 2222 mengganti port bawaan, PermitRootLogin no melarang login root, dan AllowUsers admin hanya mengizinkan user admin. Login: ssh -p 2222 admin@IP-server."
+    }
+  },
+  // 24
+  {
+    judul: "File sharing untuk client Windows",
+    lv: "C3 Menerapkan",
+    ind: "Disajikan kebutuhan folder bersama untuk client Windows, peserta didik dapat menentukan layanan server yang tepat.",
+    b: [
+      "**Samba** adalah layanan di Linux yang memakai protokol **SMB/CIFS**, yaitu protokol file sharing milik Windows. Dengan Samba, folder di server Linux muncul sebagai folder jaringan yang bisa dibuka dari komputer Windows.",
+      { t: { head: ["Layanan", "Fungsi"], rows: [
+        ["**Samba**", "Berbagi folder dan printer antara Linux dan Windows"],
+        ["NFS", "Berbagi folder antar sistem Linux/Unix"],
+        ["FTP / SFTP", "Transfer (unggah dan unduh) file"],
+        ["SSH", "Remote server lewat command line"],
+        ["DHCP", "Pembagian IP otomatis"],
+        ["DNS", "Penerjemah nama domain menjadi IP"]
+      ] } },
+      { c: [
+        { l: "Pemasangan dan konfigurasi", t: `sudo apt install samba
+sudo mkdir -p /srv/samba/publik
+sudo nano /etc/samba/smb.conf` },
+        { l: "Contoh share di /etc/samba/smb.conf", t: `[publik]
+    path = /srv/samba/publik
+    browseable = yes
+    read only = no
+    guest ok = yes` },
+        { l: "Menjalankan dan mengakses", t: `sudo smbpasswd -a budi          # user Samba
+sudo systemctl restart smbd
+# dari Windows (Run atau Explorer):
+\\\\192.168.10.2\\publik` }
+      ] }
+    ],
+    ingat: [
+      "Folder bersama untuk **Windows** = **Samba**. Konfigurasi: /etc/samba/smb.conf, layanan: smbd.",
+      "Akses dari Windows memakai alamat UNC: [[\\\\IP-server\\nama-share]].",
+      "Samba punya password sendiri yang diatur dengan [[smbpasswd]]."
+    ],
+    q: {
+      s: "Sebuah sekolah ingin membuat folder bersama di server Linux yang dapat diakses oleh komputer client Windows. Layanan server yang tepat adalah...",
+      o: ["Samba", "NFS", "SSH", "DNS"],
+      w: "Samba memakai protokol SMB/CIFS yang dikenal Windows sehingga folder Linux dapat diakses dari Windows. NFS untuk antar Linux/Unix, SSH untuk remote command line, DNS untuk penerjemah nama domain."
+    }
+  },
+  // 25
+  {
+    judul: "Backup terkompresi dengan tar",
+    lv: "C3 Menerapkan",
+    ind: "Peserta didik dapat menerapkan perintah tar dengan opsi yang tepat untuk membuat backup terkompresi.",
+    b: [
+      "[[tar]] menggabungkan banyak file dan folder menjadi satu arsip, dan dapat mengompresinya. Hafalkan arti setiap huruf opsi:",
+      { t: { head: ["Opsi", "Arti"], rows: [
+        ["[[c]]", "**c**reate: membuat arsip"],
+        ["[[x]]", "e**x**tract: mengekstrak arsip"],
+        ["[[t]]", "lis**t**: melihat isi arsip"],
+        ["[[z]]", "kompresi **gzip** (.tar.gz)"],
+        ["[[j]]", "kompresi bzip2 (.tar.bz2)"],
+        ["[[v]]", "**v**erbose: tampilkan proses"],
+        ["[[f]]", "**f**ile: nama file arsip (**selalu paling akhir** dalam gabungan opsi)"],
+        ["[[-C dir]]", "Ekstrak ke direktori tertentu"]
+      ] } },
+      { c: [{ l: "Contoh", t: `tar -czvf backup_web.tar.gz /var/www/html     # buat backup terkompresi
+tar -tzvf backup_web.tar.gz                   # lihat isinya
+tar -xzvf backup_web.tar.gz -C /tmp/restore   # ekstrak
+tar -cvf backup_web.tar /var/www/html         # arsip tanpa kompresi` }] },
+      "Rumus mudah: backup = **czvf**, ekstrak = **xzvf**."
+    ],
+    ingat: [
+      "**c**reate, **z** gzip, **v** verbose, **f** file: **-czvf**.",
+      "Ekstrak: **-xzvf**. Lihat isi: **-tzvf**.",
+      "Tanpa huruf z, arsip dibuat tetapi **tidak dikompresi**."
+    ],
+    q: {
+      s: "Perintah untuk membuat backup folder /var/www menjadi satu file terkompresi gzip bernama web.tar.gz adalah...",
+      o: ["tar -czvf web.tar.gz /var/www", "tar -xzvf web.tar.gz /var/www", "tar -tzvf web.tar.gz /var/www", "tar -cvf web.tar.gz /var/www"],
+      mono: true,
+      w: "c membuat arsip dan z mengompresi dengan gzip. x untuk mengekstrak, t untuk melihat isi. Tanpa z (-cvf), arsip tidak terkompresi."
+    }
+  },
+  // 26
+  {
+    judul: "Membaca jadwal crontab",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan baris konfigurasi crontab, peserta didik dapat menganalisis jadwal eksekusi backup otomatis.",
+    b: [
+      "**cron** menjalankan perintah secara terjadwal. Daftar jadwal dikelola dengan [[crontab -e]]. Satu baris terdiri dari **lima kolom waktu** diikuti perintah.",
+      { c: [{ l: "Format", t: `┌───────── menit        (0-59)
+│ ┌─────── jam          (0-23)
+│ │ ┌───── tanggal      (1-31)
+│ │ │ ┌─── bulan        (1-12)
+│ │ │ │ ┌─ hari dalam minggu (0-7, 0 dan 7 = Minggu, 1 = Senin)
+│ │ │ │ │
+* * * * *  perintah` }] },
+      { t: { head: ["Baris", "Jadwal"], rows: [
+        ["[[0 2 * * *]]", "Setiap hari pukul 02.00"],
+        ["[[30 2 * * 1]]", "Setiap hari **Senin** pukul 02.30"],
+        ["[[0 */6 * * *]]", "Setiap 6 jam sekali"],
+        ["[[0 0 1 * *]]", "Setiap tanggal 1 pukul 00.00"],
+        ["[[*/5 * * * *]]", "Setiap 5 menit"]
+      ] } },
+      { c: [{ l: "Perintah crontab", t: `crontab -e   # edit jadwal
+crontab -l   # lihat jadwal
+crontab -r   # hapus semua jadwal` }] },
+      "Tanda [[*]] artinya 'setiap'. Baca kolom dari kiri ke kanan: menit, jam, tanggal, bulan, hari."
+    ],
+    ingat: [
+      "Urutan kolom: **menit jam tanggal bulan hari**.",
+      "Kolom ke-3 adalah **tanggal**, kolom ke-5 adalah **hari dalam minggu**. Jangan tertukar.",
+      "[[*/n]] artinya setiap n satuan."
+    ],
+    q: {
+      s: "Perhatikan baris konfigurasi crontab berikut:",
+      code: "30 2 * * 1 /home/admin/backup.sh",
+      cl: "crontab",
+      s2: "Skrip backup tersebut akan berjalan otomatis...",
+      o: [
+        "Setiap hari Senin pukul 02.30",
+        "Setiap hari pukul 02.30",
+        "Setiap tanggal 1 pukul 02.30",
+        "Setiap 2 jam 30 menit sekali"
+      ],
+      w: "Kolom: menit=30, jam=2, tanggal=*, bulan=*, hari=1. Hari 1 adalah Senin, sehingga skrip berjalan setiap Senin pukul 02.30."
+    }
+  },
+  // 27
+  {
+    judul: "Monitoring penggunaan disk",
+    lv: "C3 Menerapkan",
+    ind: "Disajikan kasus kapasitas penyimpanan server, peserta didik dapat menentukan perintah monitoring penggunaan disk.",
+    b: [
+      "Monitoring berarti memantau sumber daya server agar masalah diketahui sebelum sistem bermasalah. Disk yang penuh dapat menghentikan layanan dan membuat backup gagal.",
+      { t: { head: ["Perintah", "Fungsi"], rows: [
+        ["[[df -h]]", "**Kapasitas, terpakai, dan sisa** tiap partisi (-h = human readable)"],
+        ["[[du -sh folder]]", "Ukuran total satu folder"],
+        ["[[du -h --max-depth=1 /var]]", "Ukuran tiap subfolder, mencari yang paling besar"],
+        ["[[free -h]]", "Penggunaan RAM dan swap"],
+        ["[[top]] / [[htop]]", "Proses dan beban CPU secara langsung"],
+        ["[[uptime]]", "Lama server hidup dan load average"],
+        ["[[lsblk]]", "Daftar disk dan partisi"]
+      ] } },
+      { c: [{ l: "Contoh", t: `df -h
+du -sh /var/log
+du -h --max-depth=1 /var | sort -h` }] },
+      "Alurnya: [[df -h]] untuk mengetahui partisi mana yang penuh, lalu [[du]] untuk mencari folder penyebabnya."
+    ],
+    ingat: [
+      "Sisa disk: **[[df -h]]**. Ukuran folder: **[[du -sh]]**. RAM: **[[free -h]]**.",
+      "df = disk free, du = disk usage.",
+      "Opsi [[-h]] membuat angka mudah dibaca (MB, GB)."
+    ],
+    q: {
+      s: "Server hampir kehabisan ruang penyimpanan. Perintah untuk melihat penggunaan dan sisa kapasitas disk pada tiap partisi dalam format yang mudah dibaca adalah...",
+      o: ["df -h", "free -h", "top", "ls -l"],
+      mono: true,
+      w: "df -h menampilkan kapasitas, terpakai, dan sisa disk per partisi. free -h untuk RAM, top untuk proses dan CPU, ls -l untuk daftar file."
+    }
+  },
+  // 28
+  {
+    judul: "Kebijakan firewall paling aman",
+    lv: "C5 Mengevaluasi",
+    ind: "Disajikan daftar layanan yang berjalan di server, peserta didik dapat mengevaluasi kebijakan firewall yang paling aman.",
+    b: [
+      "**Firewall** menyaring lalu lintas masuk dan keluar server. Di Linux alatnya iptables, nftables, atau **ufw** (versi sederhana).",
+      "Prinsip paling aman adalah **default deny**: blokir semua koneksi masuk, lalu izinkan **hanya port layanan yang memang dipakai**. Layanan yang cuma dipakai di server sendiri tidak perlu dibuka ke jaringan.",
+      { t: { head: ["Port", "Layanan"], rows: [
+        ["22", "SSH"],
+        ["23", "Telnet (tidak aman, sebaiknya ditutup)"],
+        ["21", "FTP"],
+        ["25", "SMTP (email)"],
+        ["53", "DNS"],
+        ["80", "HTTP (web)"],
+        ["443", "HTTPS (web aman)"],
+        ["445", "Samba (SMB)"],
+        ["3306", "MariaDB / MySQL"]
+      ] } },
+      { c: [{ l: "ufw", t: `sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw allow 22/tcp      # izinkan SSH dulu agar tidak terkunci
+sudo ufw allow 80/tcp
+sudo ufw enable
+sudo ufw status verbose` }] },
+      "Urutan penting: izinkan port SSH **sebelum** mengaktifkan firewall, supaya koneksi remote tidak terputus."
+    ],
+    ingat: [
+      "Kebijakan aman: **default deny**, buka hanya yang perlu.",
+      "Layanan tidak dipakai (misalnya Telnet) dan database yang hanya diakses lokal **tidak dibuka**.",
+      "Jangan memblokir port SSH tanpa jalan masuk lain bila server diakses jarak jauh."
+    ],
+    q: {
+      s: "Sebuah server menjalankan SSH (port 22), web Apache (port 80), MariaDB (port 3306), dan Telnet (port 23). MariaDB hanya diakses oleh aplikasi web di server yang sama, sedangkan Telnet tidak dipakai. Kebijakan firewall yang paling aman adalah...",
+      o: [
+        "Blokir semua koneksi masuk secara default, lalu izinkan hanya port 22 dan 80",
+        "Izinkan semua port masuk agar layanan tidak terganggu",
+        "Blokir hanya port 22, lalu buka port lainnya",
+        "Izinkan semua koneksi lalu blokir port satu per satu bila ada serangan"
+      ],
+      w: "Prinsip least privilege pada firewall: default deny, buka hanya layanan yang dibutuhkan pengguna luar (SSH dan web). MariaDB cukup diakses lokal dan Telnet tidak aman serta tidak dipakai."
+    }
+  },
+  // 29
+  {
+    judul: "Peran phpMyAdmin dalam arsitektur client-server",
+    lv: "C2 Memahami",
+    ind: "Peserta didik dapat menjelaskan peran phpMyAdmin dalam arsitektur client-server basis data.",
+    b: [
+      "Basis data bekerja dengan model **client-server**. **Server** (MariaDB/MySQL, proses [[mysqld]], port 3306) menyimpan dan memproses data. **Client** adalah program yang mengirim perintah (query) ke server.",
+      "**phpMyAdmin** adalah aplikasi web berbasis PHP yang berjalan di web server (Apache atau Nginx). Ia memberi **antarmuka grafis** untuk mengelola database tanpa mengetik perintah SQL. Dalam arsitektur client-server, phpMyAdmin berperan sebagai **client** dari server MariaDB, sedangkan pengguna mengaksesnya lewat browser.",
+      { c: [{ l: "Alur", t: `Browser  -->  Apache + PHP (phpMyAdmin)  -->  MariaDB / MySQL
+         (HTTP, port 80)                     (port 3306, menyimpan data)` }] },
+      { t: { head: ["Yang dapat dilakukan lewat phpMyAdmin", "Menu"], rows: [
+        ["Membuat dan menghapus database dan tabel", "Databases, Structure"],
+        ["Menambah, mengubah, menghapus data", "Insert, Edit, Delete"],
+        ["Membuat user dan mengatur hak akses", "User accounts, Privileges"],
+        ["Backup dan restore", "Export, Import"]
+      ] } },
+      "phpMyAdmin **bukan** server database, bukan pengganti MariaDB, dan bukan firewall. Tanpa MariaDB yang berjalan, phpMyAdmin tidak punya apa-apa untuk dikelola."
+    ],
+    ingat: [
+      "phpMyAdmin = **client berbasis web** untuk mengelola MariaDB/MySQL.",
+      "Server database = MariaDB/MySQL. Web server = Apache. phpMyAdmin hidup di atas web server.",
+      "Login phpMyAdmin memakai akun MariaDB."
+    ],
+    q: {
+      s: "Peran phpMyAdmin dalam arsitektur client-server basis data adalah...",
+      o: [
+        "Antarmuka web (client) untuk mengelola server MariaDB/MySQL",
+        "Server basis data yang menyimpan seluruh data",
+        "Layanan DNS untuk server basis data",
+        "Firewall yang melindungi server basis data"
+      ],
+      w: "phpMyAdmin hanyalah aplikasi web (client) yang mengirim perintah ke server MariaDB/MySQL. Data tetap disimpan dan diproses oleh server basis data."
+    }
+  },
+  // 30
+  {
+    judul: "Mengamankan instalasi awal MariaDB",
+    lv: "C3 Menerapkan",
+    ind: "Peserta didik dapat menerapkan perintah untuk mengamankan instalasi awal server MariaDB/MySQL.",
+    b: [
+      "Setelah MariaDB dipasang, jalankan skrip pengaman bawaan **mysql_secure_installation** (pada versi baru juga tersedia sebagai [[mariadb-secure-installation]]).",
+      { c: [{ l: "Pemasangan dan pengamanan", t: `sudo apt install mariadb-server
+sudo systemctl status mariadb
+sudo mysql_secure_installation
+sudo mysql -u root -p` }] },
+      { t: { head: ["Pertanyaan pada skrip", "Fungsi"], rows: [
+        ["Set / change root password", "Memberi password pada akun root database"],
+        ["Remove anonymous users", "Menghapus user anonim yang bisa login tanpa akun"],
+        ["Disallow root login remotely", "Melarang root login dari jaringan"],
+        ["Remove test database", "Menghapus database contoh bernama test"],
+        ["Reload privilege tables", "Menerapkan perubahan hak akses sekarang juga"]
+      ] } }
+    ],
+    ingat: [
+      "Perintahnya: **[[sudo mysql_secure_installation]]**.",
+      "Lima langkahnya: password root, hapus anonymous, larang root remote, hapus test db, reload privilege.",
+      "Layanan MariaDB bernama [[mariadb]] (atau [[mysql]])."
+    ],
+    q: {
+      s: "Perintah untuk mengamankan instalasi awal server MariaDB (mengatur password root, menghapus user anonim, dan menghapus database test) adalah...",
+      o: ["sudo mysql_secure_installation", "sudo mysqldump --secure", "sudo apt secure mariadb", "sudo systemctl secure mariadb"],
+      mono: true,
+      w: "mysql_secure_installation (atau mariadb-secure-installation) adalah skrip bawaan untuk mengamankan instalasi awal. Perintah lain tidak ada atau memiliki fungsi berbeda."
+    }
+  },
+  // 31
+  {
+    judul: "Pengaruh bind-address pada koneksi client",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan kasus client yang gagal terhubung ke server MariaDB, peserta didik dapat menganalisis pengaruh konfigurasi bind-address.",
+    b: [
+      "Parameter **bind-address** menentukan pada alamat IP mana MariaDB menerima koneksi.",
+      { t: { head: ["Nilai", "Dampak"], rows: [
+        ["[[127.0.0.1]]", "Hanya menerima koneksi dari **server itu sendiri** (localhost). Koneksi dari client lain ditolak"],
+        ["[[192.168.10.2]]", "Menerima koneksi lewat alamat IP tersebut"],
+        ["[[0.0.0.0]]", "Menerima koneksi pada **semua** alamat IP server"]
+      ] } },
+      "Pada Debian, file-nya [[/etc/mysql/mariadb.conf.d/50-server.cnf]] (pada bagian [[mysqld]]). Setelah diubah, layanan harus di-restart.",
+      { c: [{ l: "Konfigurasi dan restart", t: `[mysqld]
+bind-address = 0.0.0.0
+
+sudo systemctl restart mariadb` }] },
+      "Agar client bisa terhubung dari jaringan, **tiga syarat** harus terpenuhi:",
+      { t: { head: ["Syarat", "Contoh"], rows: [
+        ["bind-address mengizinkan koneksi jaringan", "bind-address = 0.0.0.0"],
+        ["User database dibuat untuk host client", "[[CREATE USER 'siswa'@'192.168.10.%' ...]]"],
+        ["Firewall membuka port 3306", "[[ufw allow 3306/tcp]]"]
+      ] } },
+      { c: [{ l: "Dari client", t: "mysql -h 192.168.10.2 -u siswa -p" }] }
+    ],
+    ingat: [
+      "bind-address = **127.0.0.1** berarti **hanya lokal**.",
+      "Untuk akses jaringan: ubah bind-address, buat user dengan host yang tepat, buka port **3306**.",
+      "Selalu restart MariaDB setelah mengubah file konfigurasi."
+    ],
+    q: {
+      s: "Komputer client 192.168.10.5 gagal terhubung ke server MariaDB 192.168.10.2 meskipun ping berhasil. Pada konfigurasi server terdapat baris berikut:",
+      code: "bind-address = 127.0.0.1",
+      cl: "50-server.cnf",
+      s2: "Pengaruh konfigurasi tersebut adalah...",
+      o: [
+        "MariaDB hanya menerima koneksi dari server itu sendiri (localhost), sehingga koneksi dari client ditolak",
+        "MariaDB menolak semua koneksi termasuk dari localhost",
+        "MariaDB menerima koneksi dari seluruh jaringan",
+        "MariaDB hanya menerima koneksi dari 192.168.10.5"
+      ],
+      w: "127.0.0.1 adalah alamat loopback. MariaDB hanya mendengarkan di alamat itu sehingga hanya proses di server yang sama yang bisa terhubung. Ubah ke 0.0.0.0 atau IP server, lalu restart."
+    }
+  },
+  // 32
+  {
+    judul: "Alamat akses phpMyAdmin dari browser client",
+    lv: "C3 Menerapkan",
+    ind: "Peserta didik dapat menentukan alamat akses phpMyAdmin dari browser client.",
+    b: [
+      "phpMyAdmin diakses lewat **browser** memakai protokol HTTP ke web server. Formatnya:",
+      { c: [{ l: "Format alamat", t: `http://IP-server/phpmyadmin
+http://192.168.10.2/phpmyadmin      # dari client
+http://localhost/phpmyadmin         # dari server sendiri` }] },
+      "Alamat memakai [[http]] dan port **80** (otomatis, tidak perlu diketik), bukan port 3306. Port 3306 adalah port MariaDB, bukan port web.",
+      { c: [{ l: "Pemasangan", t: `sudo apt install apache2 php php-mysql
+sudo apt install phpmyadmin     # pilih apache2 saat ditanya
+sudo systemctl restart apache2` }] },
+      "Login memakai akun MariaDB, misalnya user yang dibuat dengan [[CREATE USER]]. Pada kondisi tertentu phpMyAdmin menolak login root; gunakan user khusus."
+    ],
+    ingat: [
+      "Alamat: **http://IP-server/phpmyadmin**.",
+      "Itu port web (80), bukan port database (3306).",
+      "Pastikan Apache berjalan dan firewall mengizinkan port 80."
+    ],
+    q: {
+      s: "Server memiliki alamat IP 192.168.10.2 dengan Apache dan phpMyAdmin yang sudah terpasang. Alamat yang diketik pada browser client untuk membuka phpMyAdmin adalah...",
+      o: [
+        "http://192.168.10.2/phpmyadmin",
+        "http://192.168.10.2:3306",
+        "http://192.168.10.2:22",
+        "http://192.168.10.2/mariadb"
+      ],
+      mono: true,
+      w: "phpMyAdmin adalah aplikasi web sehingga diakses lewat http://IP-server/phpmyadmin. Port 3306 adalah port database dan port 22 adalah port SSH."
+    }
+  },
+  // 33
+  {
+    judul: "Membuat user basis data dengan SQL",
+    lv: "C3 Menerapkan",
+    ind: "Peserta didik dapat menerapkan perintah SQL untuk membuat user basis data dengan password dan host tertentu.",
+    b: [
+      "Perintah SQL untuk membuat user: **CREATE USER 'nama'@'host' IDENTIFIED BY 'password';**. Nama user dan host adalah **satu kesatuan identitas**: 'guru'@'localhost' dan 'guru'@'%' adalah dua user yang berbeda.",
+      { t: { head: ["Host", "Artinya"], rows: [
+        ["[['localhost']]", "Hanya boleh terhubung dari server itu sendiri"],
+        ["[['192.168.10.5']]", "Hanya dari satu IP tertentu"],
+        ["[['192.168.10.%']]", "Dari seluruh IP dalam jaringan 192.168.10.x"],
+        ["[['%']]", "Dari host mana pun (paling longgar)"]
+      ] } },
+      { c: [{ l: "SQL", t: `CREATE USER 'guru'@'localhost' IDENTIFIED BY 'Rahasia123';
+CREATE USER 'guru'@'192.168.10.%' IDENTIFIED BY 'Rahasia123';
+SELECT user, host FROM mysql.user;
+DROP USER 'guru'@'localhost';` }] },
+      "Masuk ke console SQL dengan [[sudo mysql -u root -p]]. Lewat phpMyAdmin: tab **User accounts**, lalu **Add user account**."
+    ],
+    ingat: [
+      "Pola: **CREATE USER 'user'@'host' IDENTIFIED BY 'password';**",
+      "Host menentukan **dari mana** user boleh terhubung. Yang paling aman adalah yang paling sempit.",
+      "User baru belum punya hak apa pun sebelum diberi **GRANT**."
+    ],
+    q: {
+      s: "Perintah SQL untuk membuat user siswa dengan password rahasia123 yang hanya boleh terhubung dari server itu sendiri adalah...",
+      o: [
+        "CREATE USER 'siswa'@'localhost' IDENTIFIED BY 'rahasia123';",
+        "CREATE USER 'siswa'@'%' IDENTIFIED BY 'rahasia123';",
+        "CREATE DATABASE 'siswa'@'localhost' IDENTIFIED BY 'rahasia123';",
+        "ADD USER siswa PASSWORD 'rahasia123';"
+      ],
+      mono: true,
+      w: "CREATE USER dengan host 'localhost' membatasi koneksi dari server itu sendiri. Host '%' membuka dari mana saja, CREATE DATABASE membuat database (bukan user), dan ADD USER bukan sintaks SQL yang valid."
+    }
+  },
+  // 34
+  {
+    judul: "Menganalisis perintah GRANT",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan perintah GRANT, peserta didik dapat menganalisis hak akses yang dimiliki user.",
+    b: [
+      "**GRANT** memberi hak akses kepada user. Bentuknya: **GRANT hak ON database.tabel TO 'user'@'host';**. Baca dari tiga bagian: apa haknya, di mana berlakunya, siapa penerimanya.",
+      { t: { head: ["Hak", "Boleh melakukan"], rows: [
+        ["[[SELECT]]", "Membaca data"],
+        ["[[INSERT]]", "Menambah data"],
+        ["[[UPDATE]]", "Mengubah data"],
+        ["[[DELETE]]", "Menghapus data"],
+        ["[[CREATE]], [[DROP]]", "Membuat dan menghapus tabel atau database"],
+        ["[[ALL PRIVILEGES]]", "Semua hak"]
+      ] } },
+      { t: { head: ["Cakupan (ON ...)", "Berlaku pada"], rows: [
+        ["[[*.*]]", "Semua database dan semua tabel"],
+        ["[[sekolah.*]]", "Semua tabel di database sekolah"],
+        ["[[sekolah.nilai]]", "Hanya tabel nilai di database sekolah"]
+      ] } },
+      { c: [{ l: "Contoh dan pemeriksaan", t: `GRANT SELECT, INSERT ON sekolah.* TO 'guru'@'localhost';
+SHOW GRANTS FOR 'guru'@'localhost';
+FLUSH PRIVILEGES;` }] }
+    ],
+    ingat: [
+      "Baca: **hak** (ON) **cakupan** (TO) **user@host**.",
+      "[[db.*]] = semua tabel di satu database. [[*.*]] = seluruh server.",
+      "[[SHOW GRANTS FOR user]] menampilkan hak yang dimiliki user."
+    ],
+    q: {
+      s: "Perhatikan perintah SQL berikut:",
+      code: "GRANT SELECT, INSERT ON sekolah.* TO 'guru'@'localhost';",
+      cl: "SQL",
+      s2: "Hak akses yang dimiliki user guru adalah...",
+      o: [
+        "Dapat membaca dan menambah data pada semua tabel di database sekolah, hanya dari localhost",
+        "Dapat membaca, menambah, mengubah, dan menghapus data pada semua database",
+        "Hanya dapat membaca data pada tabel sekolah dari host mana pun",
+        "Dapat membuat dan menghapus database sekolah"
+      ],
+      w: "SELECT dan INSERT adalah hak membaca dan menambah data. sekolah.* berarti semua tabel di database sekolah saja, dan 'localhost' membatasi koneksi dari server itu sendiri. UPDATE, DELETE, dan DROP tidak diberikan."
+    }
+  },
+  // 35
+  {
+    judul: "Hak akses sesuai prinsip least privilege",
+    lv: "C5 Mengevaluasi",
+    ind: "Disajikan kebutuhan akses data seorang guru, peserta didik dapat mengevaluasi pemberian hak akses yang sesuai prinsip keamanan (least privilege).",
+    b: [
+      "**Least privilege** (hak istimewa minimum) berarti user hanya diberi hak **yang benar-benar dibutuhkan** untuk tugasnya, pada cakupan **sesempit** mungkin, dari host **seperlunya**.",
+      "Untuk mengevaluasi sebuah GRANT, periksa empat hal:",
+      { t: { head: ["Periksa", "Pilihan aman", "Pilihan berbahaya"], rows: [
+        ["Hak", "Hanya yang dibutuhkan (misalnya SELECT)", "[[ALL PRIVILEGES]]"],
+        ["Cakupan", "Tabel atau database tertentu", "[[*.*]] (seluruh server)"],
+        ["Host", "[['localhost']] atau IP tertentu", "[['%']] (dari mana saja)"],
+        ["Hak tambahan", "Tidak ada", "[[WITH GRANT OPTION]] (bisa memberi hak ke orang lain)"]
+      ] } },
+      "Contoh: seorang guru hanya perlu **melihat** data nilai siswa. Hak yang tepat adalah SELECT pada tabel nilai saja, tanpa hak mengubah atau menghapus.",
+      { c: [{ l: "Pemberian hak yang tepat", t: "GRANT SELECT ON sekolah.nilai TO 'guru'@'localhost';" }] }
+    ],
+    ingat: [
+      "Least privilege: **hak sedikit, cakupan sempit, host terbatas**.",
+      "Hindari [[ALL PRIVILEGES]], [[*.*]], [['%']], dan [[WITH GRANT OPTION]] kecuali benar-benar perlu.",
+      "Kebutuhan hanya membaca berarti **SELECT** saja."
+    ],
+    q: {
+      s: "Seorang guru hanya perlu melihat data nilai siswa pada tabel nilai di database sekolah, dan mengaksesnya dari server itu sendiri. Pemberian hak akses yang sesuai prinsip least privilege adalah...",
+      o: [
+        "GRANT SELECT ON sekolah.nilai TO 'guru'@'localhost';",
+        "GRANT ALL PRIVILEGES ON *.* TO 'guru'@'%' WITH GRANT OPTION;",
+        "GRANT SELECT, INSERT, UPDATE, DELETE ON sekolah.* TO 'guru'@'localhost';",
+        "GRANT ALL PRIVILEGES ON sekolah.* TO 'guru'@'localhost';"
+      ],
+      mono: true,
+      w: "Kebutuhan hanya membaca tabel nilai, jadi hak SELECT pada sekolah.nilai dari localhost sudah cukup. Pilihan lain memberi hak berlebih (mengubah, menghapus, seluruh server, atau dari host mana pun)."
+    }
+  },
+  // 36
+  {
+    judul: "Mencabut hak akses dengan REVOKE",
+    lv: "C3 Menerapkan",
+    ind: "Peserta didik dapat menerapkan perintah REVOKE untuk mencabut hak akses user basis data.",
+    b: [
+      "**REVOKE** mencabut hak yang pernah diberikan dengan GRANT. Strukturnya cermin dari GRANT, dengan satu perbedaan penting: memakai **FROM**, bukan TO.",
+      { c: [{ l: "Pasangan GRANT dan REVOKE", t: `GRANT  INSERT ON sekolah.* TO   'guru'@'localhost';
+REVOKE INSERT ON sekolah.* FROM 'guru'@'localhost';
+
+REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'guru'@'localhost';
+SHOW GRANTS FOR 'guru'@'localhost';` }] },
+      { t: { head: ["Perintah", "Akibat"], rows: [
+        ["[[REVOKE INSERT ON db.* FROM user]]", "Hanya hak INSERT yang dicabut. User tetap ada"],
+        ["[[DROP USER 'user'@'host']]", "**Menghapus user** beserta semua haknya"]
+      ] } },
+      "Gunakan REVOKE bila user masih dibutuhkan tetapi haknya harus dikurangi. Gunakan DROP USER bila akun itu tidak dibutuhkan lagi."
+    ],
+    ingat: [
+      "GRANT ... **TO**. REVOKE ... **FROM**.",
+      "REVOKE mencabut **hak**, DROP USER menghapus **akun**.",
+      "Periksa hasil dengan [[SHOW GRANTS FOR 'user'@'host';]]."
+    ],
+    q: {
+      s: "Hak INSERT milik user guru pada database sekolah harus dicabut tanpa menghapus akun user tersebut. Perintah yang benar adalah...",
+      o: [
+        "REVOKE INSERT ON sekolah.* FROM 'guru'@'localhost';",
+        "REVOKE INSERT ON sekolah.* TO 'guru'@'localhost';",
+        "DROP USER 'guru'@'localhost';",
+        "DELETE INSERT FROM 'guru'@'localhost';"
+      ],
+      mono: true,
+      w: "REVOKE memakai kata FROM untuk menyebut user. TO dipakai oleh GRANT. DROP USER justru menghapus akun, dan DELETE INSERT bukan sintaks yang valid."
+    }
+  },
+  // 37
+  {
+    judul: "Backup database dengan mysqldump",
+    lv: "C3 Menerapkan",
+    ind: "Peserta didik dapat menerapkan perintah mysqldump untuk membuat backup database ke dalam file .sql.",
+    b: [
+      "[[mysqldump]] membuat salinan (dump) database dalam bentuk file teks .sql berisi perintah [[CREATE TABLE]] dan [[INSERT]]. Perintah ini dijalankan di **shell Linux**, bukan di dalam console MariaDB.",
+      { c: [{ l: "Contoh", t: `mysqldump -u root -p sekolah > sekolah.sql
+mysqldump -u root -p sekolah siswa > siswa.sql         # satu tabel
+mysqldump -u root -p --all-databases > semua.sql       # semua database
+mysqldump -u root -p sekolah | gzip > sekolah.sql.gz   # terkompresi` }] },
+      { t: { head: ["Bagian", "Arti"], rows: [
+        ["[[-u root]]", "Memakai user root"],
+        ["[[-p]]", "Minta password (diketik setelah Enter)"],
+        ["[[sekolah]]", "Nama database yang di-backup"],
+        ["[[>]]", "Arahkan keluaran ke file"],
+        ["[[sekolah.sql]]", "Nama file hasil backup"]
+      ] } },
+      "Lewat phpMyAdmin: pilih database, lalu tab **Export**, format SQL."
+    ],
+    ingat: [
+      "Backup: **[[mysqldump -u user -p namadb > file.sql]]**.",
+      "Tanda **>** = keluar ke file (backup).",
+      "Backup berkala ditambah crontab membuat backup otomatis."
+    ],
+    q: {
+      s: "Perintah untuk membuat backup database sekolah ke dalam file sekolah.sql adalah...",
+      o: [
+        "mysqldump -u root -p sekolah > sekolah.sql",
+        "mysqldump -u root -p sekolah < sekolah.sql",
+        "mysql -u root -p sekolah > sekolah.sql",
+        "mysqlbackup -u root -p sekolah.sql"
+      ],
+      mono: true,
+      w: "mysqldump menghasilkan dump, dan tanda > mengarahkan hasilnya ke file sekolah.sql. Tanda < adalah arah sebaliknya (membaca dari file), dan mysqlbackup bukan perintah standar."
+    }
+  },
+  // 38
+  {
+    judul: "Perintah restore database",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan beberapa perintah backup dan restore, peserta didik dapat menganalisis perintah yang tepat untuk melakukan restore database.",
+    b: [
+      "**Restore** mengembalikan data dari file backup. Perintahnya memakai klien [[mysql]] (bukan mysqldump) dan tanda **<** untuk **memasukkan** isi file ke database.",
+      { c: [{ l: "Langkah restore", t: `mysql -u root -p -e "CREATE DATABASE sekolah;"
+mysql -u root -p sekolah < sekolah.sql` }] },
+      { t: { head: ["Tujuan", "Perintah", "Tanda"], rows: [
+        ["Backup", "[[mysqldump -u root -p sekolah > sekolah.sql]]", "**>** keluar ke file"],
+        ["Restore", "[[mysql -u root -p sekolah < sekolah.sql]]", "**<** masuk dari file"]
+      ] } },
+      "Database tujuan harus **sudah dibuat** lebih dulu (kecuali file dump memuat perintah CREATE DATABASE). Menjalankan [[mysql ... > file]] pada saat restore keliru dan dapat menimpa file backup dengan keluaran kosong. Lewat phpMyAdmin: tab **Import**."
+    ],
+    ingat: [
+      "Backup = **mysqldump** dan **>**. Restore = **mysql** dan **<**.",
+      "Pikirkan panah: **<** data masuk ke database, **>** data keluar ke file.",
+      "Pastikan database tujuan sudah ada sebelum restore."
+    ],
+    q: {
+      s: "Perintah yang tepat untuk me-restore database sekolah dari file backup sekolah.sql adalah...",
+      o: [
+        "mysql -u root -p sekolah < sekolah.sql",
+        "mysqldump -u root -p sekolah > sekolah.sql",
+        "mysqldump -u root -p sekolah < sekolah.sql",
+        "mysql -u root -p sekolah > sekolah.sql"
+      ],
+      mono: true,
+      w: "Restore memakai klien mysql dengan tanda < untuk memasukkan isi file ke database. mysqldump dipakai untuk backup, dan tanda > mengalirkan data ke file (bukan ke database)."
+    }
+  },
+  // 39
+  {
+    judul: "Hasil query SELECT dengan WHERE, AND, dan ORDER BY",
+    lv: "C4 Menganalisis",
+    ind: "Disajikan tabel data dan query SELECT dengan WHERE, AND, dan ORDER BY, peserta didik dapat menganalisis hasil query.",
+    b: [
+      "Bentuk lengkap query:",
+      { c: [{ l: "Sintaks", t: `SELECT kolom
+FROM tabel
+WHERE kondisi
+ORDER BY kolom ASC|DESC;` }] },
+      "Cara menganalisis, urut seperti server mengerjakannya:",
+      { t: { head: ["Langkah", "Yang dilakukan"], rows: [
+        ["1. FROM", "Tentukan tabel yang dipakai"],
+        ["2. WHERE", "Saring baris. Dengan **AND**, **semua** kondisi harus benar. Dengan **OR**, cukup salah satu"],
+        ["3. ORDER BY", "Urutkan hasil. **ASC** naik (bawaan), **DESC** turun"],
+        ["4. SELECT", "Tampilkan hanya kolom yang disebut"]
+      ] } },
+      { t: { head: ["Operator", "Arti"], rows: [
+        ["[[=]], [[!=]] atau [[<>]]", "Sama dengan, tidak sama dengan"],
+        ["[[>]], [[>=]], [[<]], [[<=]]", "Lebih besar, lebih besar atau sama, dan seterusnya"],
+        ["[[LIKE 'A%']]", "Diawali huruf A"],
+        ["[[BETWEEN 70 AND 90]]", "Dalam rentang 70 sampai 90"],
+        ["[[IN ('X','Y')]]", "Salah satu dari daftar"]
+      ] } }
+    ],
+    ingat: [
+      "**AND** = semua kondisi benar. **OR** = salah satu benar.",
+      "**ORDER BY ... DESC** = dari terbesar ke terkecil. Tanpa keterangan berarti ASC.",
+      "Selalu coret baris yang gagal WHERE lebih dulu, baru urutkan."
+    ],
+    q: {
+      s: "Perhatikan tabel siswa berikut:",
+      table: {
+        head: ["id", "nama", "kelas", "nilai"],
+        rows: [
+          ["1", "Andi", "XI-TKJ1", "85"],
+          ["2", "Budi", "XI-TKJ2", "90"],
+          ["3", "Citra", "XI-TKJ1", "78"],
+          ["4", "Dina", "XI-TKJ1", "92"],
+          ["5", "Eko", "XI-TKJ2", "70"]
+        ]
+      },
+      code: `SELECT nama, nilai
+FROM siswa
+WHERE kelas = 'XI-TKJ1' AND nilai >= 80
+ORDER BY nilai DESC;`,
+      cl: "SQL",
+      s2: "Hasil query tersebut adalah...",
+      o: [
+        "Dina (92), kemudian Andi (85)",
+        "Andi (85), kemudian Dina (92)",
+        "Dina (92), Andi (85), kemudian Budi (90)",
+        "Dina (92), Andi (85), kemudian Citra (78)"
+      ],
+      w: "Baris kelas XI-TKJ1: Andi 85, Citra 78, Dina 92. Syarat nilai >= 80 menyisakan Andi dan Dina (Citra gugur). DESC mengurutkan dari terbesar, sehingga Dina 92 lebih dulu, lalu Andi 85."
+    }
+  },
+  // 40
+  {
+    judul: "UPDATE tanpa klausa WHERE",
+    lv: "C5 Mengevaluasi",
+    ind: "Disajikan perintah UPDATE tanpa klausa WHERE, peserta didik dapat mengevaluasi akibat dan perbaikannya.",
+    b: [
+      "**UPDATE** mengubah data yang sudah ada. **WHERE** menentukan baris mana yang diubah. Tanpa WHERE, perubahan berlaku pada **seluruh baris** tabel. Hal yang sama berlaku untuk **DELETE**: tanpa WHERE semua baris terhapus.",
+      { c: [{ l: "Benar dan salah", t: `UPDATE siswa SET kelas = 'XII-TKJ1' WHERE id = 3;   -- hanya siswa id 3
+UPDATE siswa SET kelas = 'XII-TKJ1';                 -- SEMUA siswa berubah!` }] },
+      "**Pencegahan** sebelum mengubah data penting:",
+      { c: [{ l: "Kebiasaan aman", t: `SELECT * FROM siswa WHERE id = 3;   -- cek dulu baris yang akan terkena
+
+START TRANSACTION;
+UPDATE siswa SET kelas = 'XII-TKJ1' WHERE id = 3;
+SELECT * FROM siswa;                 -- periksa hasilnya
+ROLLBACK;   -- batalkan, atau COMMIT; untuk menyimpan` }] },
+      "**Perbaikan** setelah terlanjur terjadi:",
+      { t: { head: ["Kondisi", "Perbaikan"], rows: [
+        ["Masih dalam transaksi dan belum COMMIT (tabel InnoDB)", "[[ROLLBACK;]]"],
+        ["Sudah tersimpan (autocommit aktif)", "**Restore dari backup** ([[mysql ... < backup.sql]]), lalu ulangi perubahan dengan WHERE yang benar"]
+      ] } },
+      "Karena itu backup rutin dengan [[mysqldump]] sangat penting."
+    ],
+    ingat: [
+      "UPDATE/DELETE **tanpa WHERE** mengenai **semua baris**.",
+      "Biasakan menjalankan SELECT dengan WHERE yang sama sebelum UPDATE atau DELETE.",
+      "Pemulihan paling andal: backup. ROLLBACK hanya bisa jika masih dalam transaksi."
+    ],
+    q: {
+      s: "Seorang admin ingin mengubah kelas siswa dengan id 3 saja, tetapi menjalankan perintah berikut tanpa transaksi:",
+      code: "UPDATE siswa SET kelas = 'XII-TKJ1';",
+      cl: "SQL",
+      s2: "Akibat perintah tersebut dan perbaikannya adalah...",
+      o: [
+        "Kelas seluruh siswa berubah. Pulihkan dari backup (atau ROLLBACK bila masih dalam transaksi), lalu ulangi dengan WHERE id = 3",
+        "Hanya baris pertama yang berubah sehingga tidak perlu perbaikan",
+        "Perintah ditolak karena error sintaks, cukup dijalankan ulang",
+        "Hanya siswa dengan id 3 yang berubah sehingga tidak ada masalah"
+      ],
+      w: "Tanpa WHERE, UPDATE mengenai seluruh baris tabel. Karena sudah tersimpan, jalan pemulihan adalah restore dari backup, lalu ulangi perintah dengan WHERE id = 3 (sebaiknya dalam transaksi)."
+    }
+  }
+];
+
+// Urutan opsi diacak secara tetap per nomor soal. Jawaban benar selalu o[0] di data.
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const ORDER_CACHE = {};
+function order(n) {
+  if (ORDER_CACHE[n]) return ORDER_CACHE[n];
+  const rnd = mulberry32(n * 7919 + 24);
+  const idx = [0, 1, 2, 3];
+  for (let i = 3; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    const t = idx[i]; idx[i] = idx[j]; idx[j] = t;
+  }
+  ORDER_CACHE[n] = idx;
+  return idx;
+}
+
+</script>
+<script>
+(function () {
+  "use strict";
+
+  var TOTAL = DATA.length;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function fmt(s) {
+    return esc(s)
+      .replace(/\[\[(.+?)\]\]/g, "<code>$1</code>")
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  }
+
+  /* ---------- penyimpanan progres (hanya di browser ini) ---------- */
+  var KEY = "asj-xi-tkj-kisi-v1";
+  var store = { paham: {}, jawab: {}, best: null };
+  try {
+    var raw = localStorage.getItem(KEY);
+    if (raw) {
+      var p = JSON.parse(raw);
+      if (p && typeof p === "object") {
+        store.paham = p.paham || {};
+        store.jawab = p.jawab || {};
+        store.best = typeof p.best === "number" ? p.best : null;
+      }
+    }
+  } catch (e) { /* storage tidak tersedia */ }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { /* abaikan */ }
+  }
+
+  /* ---------- potongan HTML ---------- */
+  function tableHTML(t) {
+    return '<div class="tbl"><table><thead><tr>' +
+      t.head.map(function (h) { return "<th>" + fmt(h) + "</th>"; }).join("") +
+      "</tr></thead><tbody>" +
+      t.rows.map(function (r) {
+        return "<tr>" + r.map(function (c) { return "<td>" + fmt(c) + "</td>"; }).join("") + "</tr>";
+      }).join("") +
+      "</tbody></table></div>";
+  }
+  function codeHTML(arr) {
+    return arr.map(function (c) {
+      return '<figure class="term">' +
+        (c.l ? "<figcaption>" + esc(c.l) + "</figcaption>" : "") +
+        "<pre><code>" + esc(c.t) + "</code></pre></figure>";
+    }).join("");
+  }
+  function blocksHTML(b) {
+    return b.map(function (x) {
+      if (typeof x === "string") return "<p>" + fmt(x) + "</p>";
+      if (x.t) return tableHTML(x.t);
+      if (x.c) return codeHTML(x.c);
+      return "";
+    }).join("");
+  }
+  function groupOf(n) {
+    for (var i = 0; i < GROUPS.length; i++) {
+      if (n >= GROUPS[i].from && n <= GROUPS[i].to) return GROUPS[i];
+    }
+    return GROUPS[0];
+  }
+
+  function quizHTML(n, label) {
+    var q = DATA[n - 1].q;
+    var ord = order(n);
+    var h = '<section class="qbox" data-n="' + n + '"><div class="q-h">' + esc(label) + "</div>";
+    h += '<p class="q-s">' + fmt(q.s) + "</p>";
+    if (q.table) h += tableHTML(q.table);
+    if (q.code) h += codeHTML([{ l: q.cl || "", t: q.code }]);
+    if (q.s2) h += '<p class="q-s">' + fmt(q.s2) + "</p>";
+    h += '<div class="opts' + (q.mono ? " mono" : "") + '">';
+    ord.forEach(function (oi, pos) {
+      h += '<button type="button" class="opt" data-pos="' + pos + '"><span class="ltr">' +
+        "ABCD".charAt(pos) + '</span><span class="otx">' + esc(q.o[oi]) + "</span></button>";
+    });
+    h += '</div><div class="fb" hidden></div></section>';
+    return h;
+  }
+
+  function itemHTML(n) {
+    var it = DATA[n - 1];
+    var g = groupOf(n);
+    var done = !!store.paham[n];
+    var h = '<article class="item">';
+    h += '<div class="crumb"><span class="no">Kisi-kisi ' + n + ' <span class="of">dari ' + TOTAL + "</span></span>" +
+      '<span class="mp">' + esc(g.name) + '</span><span class="lv">' + esc(it.lv) + "</span></div>";
+    h += "<h2>" + esc(it.judul) + "</h2>";
+    h += '<p class="ind"><span>Indikator di lembar kisi-kisi</span>' + esc(it.ind) + "</p>";
+    h += '<section class="read">' + blocksHTML(it.b) + "</section>";
+    h += '<section class="note"><h3>Yang perlu diingat</h3><ul>' +
+      it.ingat.map(function (x) { return "<li>" + fmt(x) + "</li>"; }).join("") + "</ul></section>";
+    h += quizHTML(n, "Soal latihan nomor " + n);
+    h += '<div class="pager">';
+    h += n > 1
+      ? '<a class="btn" href="#k-' + (n - 1) + '">&larr; Kisi-kisi ' + (n - 1) + "</a>"
+      : "<span></span>";
+    h += '<button type="button" class="btn paham' + (done ? " is-on" : "") + '" data-n="' + n + '">' +
+      (done ? "Sudah paham" : "Tandai sudah paham") + "</button>";
+    h += n < TOTAL
+      ? '<a class="btn btn-primary" href="#k-' + (n + 1) + '">Kisi-kisi ' + (n + 1) + " &rarr;</a>"
+      : '<a class="btn btn-primary" href="#latihan">Mulai latihan 40 soal &rarr;</a>';
+    h += "</div></article>";
+    return h;
+  }
+
+  /* ---------- navigasi nomor ---------- */
+  function buildNav(cur) {
+    var h = "";
+    GROUPS.forEach(function (g) {
+      h += '<div class="ng"><div class="ng-t">' + esc(g.name) + '</div><div class="ng-n">';
+      for (var n = g.from; n <= g.to; n++) {
+        var c = "nb";
+        if (store.paham[n]) c += " is-done";
+        if (n === cur) c += " is-cur";
+        h += '<a class="' + c + '" href="#k-' + n + '" aria-label="Kisi-kisi ' + n + '"' +
+          (n === cur ? ' aria-current="page"' : "") + ">" + n + "</a>";
+      }
+      h += "</div></div>";
+    });
+    $("#nav").innerHTML = h;
+  }
+  function updateProg() {
+    var c = 0;
+    for (var n = 1; n <= TOTAL; n++) if (store.paham[n]) c++;
+    $("#pt").textContent = c + " dari " + TOTAL + " kisi-kisi sudah dipahami";
+    $("#pb").style.width = (c / TOTAL * 100) + "%";
+    $("#prog").setAttribute("aria-valuenow", String(c));
+  }
+
+  /* ---------- jawaban soal ---------- */
+  var view = "materi";
+  var cur = 1;
+  var L = { i: 0, res: [], done: false };
+
+  function answer(box, pos, ctx) {
+    if (box.getAttribute("data-done")) return;
+    var n = +box.getAttribute("data-n");
+    var q = DATA[n - 1].q;
+    var correctPos = order(n).indexOf(0);
+    var ok = pos === correctPos;
+    box.setAttribute("data-done", "1");
+    Array.prototype.forEach.call(box.querySelectorAll(".opt"), function (b, i) {
+      b.disabled = true;
+      if (i === correctPos) b.classList.add("ok");
+      if (i === pos && !ok) b.classList.add("no");
+    });
+    var fb = box.querySelector(".fb");
+    fb.hidden = false;
+    fb.className = "fb " + (ok ? "fb-ok" : "fb-no");
+    fb.innerHTML = "<strong>" + (ok ? "Benar." : "Belum tepat.") + "</strong> Jawaban yang benar: <b>" +
+      "ABCD".charAt(correctPos) + "</b>. " + fmt(q.w) +
+      (ctx === "item" ? '<div class="fb-act"><button type="button" class="lnk retry">Ulangi soal ini</button></div>' : "");
+    if (ctx === "item") {
+      store.jawab[n] = ok ? 1 : 0;
+      save();
+    } else {
+      L.res[n - 1] = ok ? 1 : 0;
+      var nx = $("#lat-next");
+      if (nx) nx.hidden = false;
+    }
+    if (fb.scrollIntoView) fb.scrollIntoView({ block: "nearest" });
+  }
+
+  /* ---------- tampilan: materi ---------- */
+  function showItem(n) {
+    view = "materi";
+    cur = n;
+    $("#main").innerHTML = itemHTML(n);
+    buildNav(n);
+    $("#navsum").textContent = "Kisi-kisi " + n + " dari " + TOTAL + " · pilih nomor";
+    document.title = "Kisi-Kisi ASJ XI TKJ";
+  }
+
+  /* ---------- tampilan: latihan ---------- */
+  function latihanHTML() {
+    if (L.done) return resultHTML();
+    var n = L.i + 1;
+    var h = '<div class="lat">';
+    h += '<div class="crumb"><span class="no">Latihan 40 soal berurutan</span><span class="mp">Nomor soal sama dengan nomor kisi-kisi</span></div>';
+    h += "<h2>Soal " + n + " dari " + TOTAL + "</h2>";
+    h += '<div class="bar" role="progressbar" aria-label="Kemajuan latihan" aria-valuemin="0" aria-valuemax="' + TOTAL +
+      '" aria-valuenow="' + L.i + '"><i style="width:' + (L.i / TOTAL * 100) + '%"></i></div>';
+    h += '<p class="lat-meta">Kisi-kisi ' + n + " · " + esc(groupOf(n).name) + "</p>";
+    h += quizHTML(n, "Soal nomor " + n);
+    h += '<div class="pager"><button type="button" class="btn" id="lat-restart">Mulai ulang</button>' +
+      '<button type="button" class="btn btn-primary" id="lat-next" hidden>' +
+      (n === TOTAL ? "Lihat hasil" : "Soal berikutnya &rarr;") + "</button></div></div>";
+    return h;
+  }
+  function resultHTML() {
+    var score = 0, wrong = [];
+    for (var i = 0; i < TOTAL; i++) {
+      if (L.res[i] === 1) score++; else wrong.push(i + 1);
+    }
+    if (store.best === null || score > store.best) { store.best = score; save(); }
+    var msg = score >= 34
+      ? "Hasil yang kuat. Ulangi nomor yang salah, lalu tinggal merapikan hafalan perintah."
+      : score >= 24
+        ? "Cukup baik. Buka lagi kisi-kisi nomor yang salah dan baca bagian 'Yang perlu diingat'."
+        : "Masih banyak yang perlu diulang. Mulai dari materi per kisi-kisi, lalu coba latihan lagi.";
+    var h = '<div class="lat"><div class="crumb"><span class="no">Hasil latihan</span></div>';
+    h += '<h2>Skor kamu <span class="score">' + score + "/" + TOTAL + "</span></h2>";
+    h += "<p>" + esc(msg) + "</p>";
+    if (store.best !== null) h += '<p class="lat-meta">Skor terbaik di browser ini: ' + store.best + "/" + TOTAL + "</p>";
+    if (wrong.length) {
+      h += '<h3 class="sub">Nomor yang salah (buka untuk belajar ulang)</h3><div class="ng-n wrong">' +
+        wrong.map(function (n) { return '<a class="nb" href="#k-' + n + '">' + n + "</a>"; }).join("") + "</div>";
+    } else {
+      h += '<p class="fb fb-ok"><strong>Semua benar.</strong> Tidak ada nomor yang perlu diulang.</p>';
+    }
+    h += '<div class="pager"><button type="button" class="btn" id="lat-restart">Ulangi dari soal 1</button>' +
+      '<a class="btn btn-primary" href="#ringkasan">Buka ringkasan</a></div></div>';
+    return h;
+  }
+  function showLatihan() {
+    view = "latihan";
+    $("#main").innerHTML = latihanHTML();
+    buildNav(0);
+    $("#navsum").textContent = "Pilih nomor kisi-kisi (1–" + TOTAL + ")";
+  }
+
+  /* ---------- tampilan: ringkasan ---------- */
+  function showRingkasan() {
+    view = "ringkasan";
+    var h = '<div class="crumb"><span class="no">Ringkasan</span><span class="mp">Semua poin yang perlu diingat, urut nomor kisi-kisi</span></div>';
+    h += "<h2>Ringkasan 40 kisi-kisi</h2>";
+    GROUPS.forEach(function (g) {
+      h += '<h3 class="sub">' + esc(g.name) + '</h3><div class="sum-grid">';
+      for (var n = g.from; n <= g.to; n++) {
+        var it = DATA[n - 1];
+        h += '<div class="sum"><h4><a href="#k-' + n + '"><span class="sn">' + n + "</span> " + esc(it.judul) + "</a></h4><ul>" +
+          it.ingat.map(function (x) { return "<li>" + fmt(x) + "</li>"; }).join("") + "</ul></div>";
+      }
+      h += "</div>";
+    });
+    $("#main").innerHTML = '<div class="ring">' + h + "</div>";
+    buildNav(0);
+    $("#navsum").textContent = "Pilih nomor kisi-kisi (1–" + TOTAL + ")";
+  }
+
+  /* ---------- router ---------- */
+  var first = true;
+  function setTabs() {
+    var tabs = document.querySelectorAll(".tabs a");
+    Array.prototype.forEach.call(tabs, function (a) {
+      var on = a.getAttribute("data-tab") === view;
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+  }
+  function route() {
+    var h = location.hash.replace(/^#/, "");
+    var m = /^k-(\d{1,2})$/.exec(h);
+    if (h === "latihan") showLatihan();
+    else if (h === "ringkasan") showRingkasan();
+    else if (m && +m[1] >= 1 && +m[1] <= TOTAL) showItem(+m[1]);
+    else showItem(1);
+    setTabs();
+    updateProg();
+    if (!mq.matches) $("#navd").open = false;
+    if (!first) {
+      var l = $(".layout");
+      if (l && l.scrollIntoView) l.scrollIntoView({ block: "start" });
+    }
+    first = false;
+  }
+
+  /* ---------- event ---------- */
+  var mq = window.matchMedia("(min-width: 900px)");
+  function syncNav() { $("#navd").open = mq.matches; }
+  if (mq.addEventListener) mq.addEventListener("change", syncNav);
+  else if (mq.addListener) mq.addListener(syncNav);
+  syncNav();
+
+  $("#main").addEventListener("click", function (e) {
+    var t = e.target;
+    var opt = t.closest ? t.closest(".opt") : null;
+    if (opt) {
+      var box = opt.closest(".qbox");
+      answer(box, +opt.getAttribute("data-pos"), view === "latihan" ? "lat" : "item");
+      return;
+    }
+    var retry = t.closest ? t.closest(".retry") : null;
+    if (retry) {
+      var qb = retry.closest(".qbox");
+      var n = +qb.getAttribute("data-n");
+      var wrap = document.createElement("div");
+      wrap.innerHTML = quizHTML(n, "Soal latihan nomor " + n);
+      qb.parentNode.replaceChild(wrap.firstChild, qb);
+      return;
+    }
+    var pm = t.closest ? t.closest(".paham") : null;
+    if (pm) {
+      var k = +pm.getAttribute("data-n");
+      store.paham[k] = store.paham[k] ? 0 : 1;
+      save();
+      pm.classList.toggle("is-on", !!store.paham[k]);
+      pm.textContent = store.paham[k] ? "Sudah paham" : "Tandai sudah paham";
+      buildNav(cur);
+      updateProg();
+      return;
+    }
+    if (t.id === "lat-next") {
+      L.i++;
+      if (L.i >= TOTAL) L.done = true;
+      showLatihan();
+      var l = $(".layout");
+      if (l && l.scrollIntoView) l.scrollIntoView({ block: "start" });
+      return;
+    }
+    if (t.id === "lat-restart") {
+      L = { i: 0, res: [], done: false };
+      showLatihan();
+    }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey || view !== "materi") return;
+    var tg = e.target;
+    if (tg && /INPUT|TEXTAREA|SELECT/.test(tg.tagName)) return;
+    if (e.key === "ArrowRight" && cur < TOTAL) location.hash = "#k-" + (cur + 1);
+    if (e.key === "ArrowLeft" && cur > 1) location.hash = "#k-" + (cur - 1);
+  });
+
+  window.addEventListener("hashchange", route);
+  route();
+})();
+
+</script>
+
+</body></html>
